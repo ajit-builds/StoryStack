@@ -1,0 +1,100 @@
+{
+  "client_id": "CLIENT_01",
+  "brand_name": "VoltPulse Media",
+  "agency": "StoryStack",
+  "city": "Bengaluru, India",
+  "domain": "Consumer hardware, power electronics, wireless silicon, and semiconductor engineering",
+  "target_audience": "Indian hardware engineers, embedded and semiconductor designers, and deep-tech startup founders",
+  "positioning": "Rigorous, benchmark-literate technical journalism that connects global public hardware standards to Indian engineering and manufacturing realities.",
+  "voice_rules": {
+    "tone": [
+      "analytical",
+      "concise",
+      "standards-grounded",
+      "pragmatic"
+    ],
+    "sentence_length_avg_words": {
+      "min": 10,
+      "max": 22
+    },
+    "reading_level": {
+      "metric": "Flesch-Kincaid Grade",
+      "min": 10,
+      "max": 12
+    },
+    "emoji_policy": {
+      "linkedin": 0,
+      "newsletter": 0,
+      "x_twitter": 0
+    },
+    "banned_cliches": [
+      "game-changer",
+      "revolutionize",
+      "delve",
+      "unlock the power",
+      "cutting-edge",
+      "disruptive",
+      "paradigm shift",
+      "seamless",
+      "in today's fast-paced world",
+      "tapestry",
+      "testament",
+      "next-gen magic"
+    ],
+    "cadence": [
+      "Hook",
+      "Core Fact",
+      "So-What",
+      "CTA"
+    ]
+  },
+  "disclosure_policy": {
+    "regulatory_framework": "ASCI September 2026 Guidelines for Responsible Labelling of Synthetically Generated Content (SGC) in India",
+    "mandatory_hitl_signoff": true,
+    "standard_disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026)."
+  },
+  "approved_samples": [
+    {
+      "sample_id": "SAMPLE_LI_01",
+      "channel": "linkedin",
+      "title": "PCIe 5.0 NVMe M.2 Thermal Throttling on Compact Workstations",
+      "real_world_standard_anchor": "PCI-SIG PCIe 5.0 Base Specification (32 GT/s per lane)",
+      "fictional_brief_entity": "Kaveri-AI M5 reference board (VoltPulse Media Bengaluru test bench)",
+      "cadence_parts": {
+        "hook": "Gen5 NVMe drives promise massive throughput, yet uncooled M.2 modules throttle within ninety seconds under sustained edge-AI workloads.",
+        "core_fact": "The PCI-SIG PCIe 5.0 specification doubles per-lane signaling to 32 GT/s for high-speed storage. Four-lane M.2 drives routinely exceed 14 GB/s in sequential reads under synthetic tests. On VoltPulse Media's Bengaluru bench, the Kaveri-AI M5 reference board pushed controller temperatures past 78°C during sustained checkpoint writes.",
+        "so_what": "Indian embedded teams designing compact fanless boxes cannot rely on bare motherboard heat spreaders anymore. Selecting Gen4 drives or adding active finned heatsinks preserves predictable latency without blowing thermal budgets.",
+        "cta": "Read our full thermal trace breakdown on VoltPulse Media and share your M.2 cooling targets below."
+      },
+      "full_text": "Gen5 NVMe drives promise massive throughput, yet uncooled M.2 modules throttle within ninety seconds under sustained edge-AI workloads.\n\nThe PCI-SIG PCIe 5.0 specification doubles per-lane signaling to 32 GT/s for high-speed storage. Four-lane M.2 drives routinely exceed 14 GB/s in sequential reads under synthetic tests. On VoltPulse Media's Bengaluru bench, the Kaveri-AI M5 reference board pushed controller temperatures past 78°C during sustained checkpoint writes.\n\nIndian embedded teams designing compact fanless boxes cannot rely on bare motherboard heat spreaders anymore. Selecting Gen4 drives or adding active finned heatsinks preserves predictable latency without blowing thermal budgets.\n\nRead our full thermal trace breakdown on VoltPulse Media and share your M.2 cooling targets below."
+    },
+    {
+      "sample_id": "SAMPLE_X_01",
+      "channel": "x_twitter",
+      "title": "Wi-Fi 7 MLO Stability in Dense Concrete Environments",
+      "real_world_standard_anchor": "IEEE 802.11be / Wi-Fi 7 (320 MHz channels, 4096-QAM, Multi-Link Operation)",
+      "fictional_brief_entity": "Nakshatra-BE7 wireless lab bench",
+      "cadence_parts": {
+        "hook": "Wi-Fi 7 peak throughput drops sharply across thick concrete walls in Indian apartments.",
+        "core_fact": "IEEE 802.11be combines 320 MHz channels, 4096-QAM, and Multi-Link Operation.",
+        "so_what": "Nakshatra-BE7 tests confirm active steering stabilizes congested links;",
+        "cta": "inspect latency logs on VoltPulse Media."
+      },
+      "full_text": "Wi-Fi 7 peak throughput drops sharply across thick concrete walls in Indian apartments. IEEE 802.11be combines 320 MHz channels, 4096-QAM, and Multi-Link Operation. Nakshatra-BE7 tests confirm active steering stabilizes congested links; inspect latency logs on VoltPulse Media."
+    },
+    {
+      "sample_id": "SAMPLE_NL_01",
+      "channel": "newsletter",
+      "title": "240W GaN USB-C PD 3.1 EPR Reference Design Digest",
+      "real_world_standard_anchor": "USB-IF USB Power Delivery 3.1 Extended Power Range (240W at 48V / 5A)",
+      "fictional_brief_entity": "ArcGrid Power 240W GaN prototype (Coimbatore teardown)",
+      "cadence_parts": {
+        "hook": "High-wattage mobile workstations no longer require bulky charging bricks inside your field backpack.",
+        "core_fact": "The USB-IF USB Power Delivery 3.1 Extended Power Range spec scales Type-C output to 240W at 48V and 5A. Gallium Nitride devices switch faster than silicon MOSFETs, cutting transformer size and heat. In our Coimbatore teardown, ArcGrid Power's 240W GaN unit hit 93 percent efficiency under full load.",
+        "so_what": "Hardware startups building portable robotics controllers can adopt one certified EPR power architecture.",
+        "cta": "Review the full schematic notes and thermal curves in Friday's VoltPulse Media hardware dispatch."
+      },
+      "full_text": "High-wattage mobile workstations no longer require bulky charging bricks inside your field backpack.\n\nThe USB-IF USB Power Delivery 3.1 Extended Power Range spec scales Type-C output to 240W at 48V and 5A. Gallium Nitride devices switch faster than silicon MOSFETs, cutting transformer size and heat. In our Coimbatore teardown, ArcGrid Power's 240W GaN unit hit 93 percent efficiency under full load.\n\nHardware startups building portable robotics controllers can adopt one certified EPR power architecture.\n\nReview the full schematic notes and thermal curves in Friday's VoltPulse Media hardware dispatch."
+    }
+  ]
+}

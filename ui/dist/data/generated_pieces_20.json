@@ -1,0 +1,1650 @@
+[
+  {
+    "piece_id": "PIECE_01",
+    "channel": "LinkedIn",
+    "publish_date": "2027-01-04",
+    "headline": "Kaveri Silicon Samples KS-BE7200 Tri-Band Wi-Fi 7 Router SoC in Bengaluru",
+    "stage2_draft": {
+      "piece_id": "PIECE_01",
+      "client_id": "CLIENT_01",
+      "channel": "LinkedIn",
+      "draft_text": "Dense urban apartment towers punish single-band wireless routers with unpredictable jitter during peak evening traffic. Under the IEEE 802.11be Wi-Fi 7 specification, radios pair 320 MHz channel widths and 4096-QAM modulation with Multi-Link Operation across 2.4 GHz, 5 GHz, and 6 GHz spectrum. Kaveri Silicon now samples its KS-BE7200 router silicon in Bengaluru with INR 18,900 evaluation kits for local manufacturers, reporting a 41 percent reduction in 99th-percentile latency during Whitefield interference runs. Indian ODM teams targeting high-density broadband gateways can evaluate domestic silicon without waiting on overseas reference boards. Inspect Kaveri Silicon's RF chamber summary on VoltPulse Media and share your MLO deployment targets.",
+      "word_count": 105,
+      "atomic_claims": [
+        {
+          "claim_id": "P01_C1",
+          "claim_text": "IEEE 802.11be (Wi-Fi 7) combines 320 MHz channels, 4096-QAM modulation, and Multi-Link Operation across 2.4 GHz, 5 GHz, and 6 GHz bands.",
+          "claimed_source_type": "public_tech_standard"
+        },
+        {
+          "claim_id": "P01_C2",
+          "claim_text": "Bengaluru startup Kaveri Silicon samples the KS-BE7200 router SoC with evaluation kits priced at INR 18,900.",
+          "claimed_source_type": "client_brief"
+        },
+        {
+          "claim_id": "P01_C3",
+          "claim_text": "Kaveri Silicon reported a 41 percent drop in 99th-percentile latency using dual-link MLO in Whitefield interference tests.",
+          "claimed_source_type": "client_brief"
+        }
+      ]
+    },
+    "stage3_verification": {
+      "piece_id": "PIECE_01",
+      "claim_audit": [
+        {
+          "claim_id": "P01_C1",
+          "claim_text": "IEEE 802.11be (Wi-Fi 7) combines 320 MHz channels, 4096-QAM modulation, and Multi-Link Operation across 2.4 GHz, 5 GHz, and 6 GHz bands.",
+          "claim_tier": "Tier_1_Public",
+          "verdict": "Correct",
+          "public_source_url": "https://www.wi-fi.org/discover-wi-fi/wi-fi-certified-7",
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Confirmed against Wi-Fi Alliance Wi-Fi CERTIFIED 7 public capability summary."
+        },
+        {
+          "claim_id": "P01_C2",
+          "claim_text": "Bengaluru startup Kaveri Silicon samples the KS-BE7200 router SoC with evaluation kits priced at INR 18,900.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Fictional startup, model, and INR price explicitly stated in PIECE_01 input summary."
+        },
+        {
+          "claim_id": "P01_C3",
+          "claim_text": "Kaveri Silicon reported a 41 percent drop in 99th-percentile latency using dual-link MLO in Whitefield interference tests.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Internal Whitefield test metric grounded in PIECE_01 input summary; unverifiable publicly."
+        }
+      ],
+      "originality_check": {
+        "max_4gram_overlap_pct": 12.39,
+        "trademark_or_slogan_flags": [],
+        "originality_pass": true
+      },
+      "license_flags": [],
+      "gate_status": "PASS"
+    },
+    "stage4_final": {
+      "piece_id": "PIECE_01",
+      "client_id": "CLIENT_01",
+      "channel": "LinkedIn",
+      "final_copy": "Dense urban apartment towers punish single-band wireless routers with unpredictable jitter during peak evening traffic. Under the IEEE 802.11be Wi-Fi 7 specification, radios pair 320 MHz channel widths and 4096-QAM modulation with Multi-Link Operation across 2.4 GHz, 5 GHz, and 6 GHz spectrum. Kaveri Silicon now samples its KS-BE7200 router silicon in Bengaluru with INR 18,900 evaluation kits for local manufacturers, reporting a 41 percent reduction in 99th-percentile latency during Whitefield interference runs. Indian ODM teams targeting high-density broadband gateways can evaluate domestic silicon without waiting on overseas reference boards. Inspect Kaveri Silicon's RF chamber summary on VoltPulse Media and share your MLO deployment targets.\n\nDisclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "unverifiable_claims_summary": [
+        {
+          "claim_id": "P01_C2",
+          "claim_text": "Bengaluru startup Kaveri Silicon samples the KS-BE7200 router SoC with evaluation kits priced at INR 18,900.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        },
+        {
+          "claim_id": "P01_C3",
+          "claim_text": "Kaveri Silicon reported a 41 percent drop in 99th-percentile latency using dual-link MLO in Whitefield interference tests.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        }
+      ],
+      "originality_score_pct": 12.39,
+      "approval_status": "PENDING_MANAGER_HITL"
+    }
+  },
+  {
+    "piece_id": "PIECE_02",
+    "channel": "LinkedIn",
+    "publish_date": "2027-01-05",
+    "headline": "DeccanThermals Unveils DT-G6R2 Vapor-Chamber Heatsink for PCIe 6.0 SSDs",
+    "stage2_draft": {
+      "piece_id": "PIECE_02",
+      "client_id": "CLIENT_01",
+      "channel": "LinkedIn",
+      "draft_text": "Next-generation enterprise NVMe controllers face severe thermal throttling well before chassis airflow saturates. The PCI-SIG PCIe 6.0 standard boosts per-lane signaling to 64 GT/s by adopting PAM4 modulation alongside fixed 256-byte FLIT packets and lightweight error correction. Priced at INR 3,499, DeccanThermals' DT-G6R2 vapor-chamber M.2 module dropped controller peak temperatures from 84 degrees Celsius down to 63 degrees Celsius across twenty-minute endurance logs. Server integrators in India deploying dense Gen6 boot arrays can hold full transfer rates without loud high-RPM fans. Review the complete thermal dissipation graph on VoltPulse Media and tell us your rack airflow constraints.",
+      "word_count": 97,
+      "atomic_claims": [
+        {
+          "claim_id": "P02_C1",
+          "claim_text": "PCI-SIG PCIe 6.0 reaches 64 GT/s per lane using PAM4 modulation, fixed 256-byte FLIT encoding, and lightweight FEC.",
+          "claimed_source_type": "public_tech_standard"
+        },
+        {
+          "claim_id": "P02_C2",
+          "claim_text": "DeccanThermals priced the DT-G6R2 M.2 vapor-chamber heatsink at INR 3,499.",
+          "claimed_source_type": "client_brief"
+        },
+        {
+          "claim_id": "P02_C3",
+          "claim_text": "DeccanThermals measured controller peak temperatures falling from 84 degrees Celsius to 63 degrees Celsius over 20-minute sustained workloads.",
+          "claimed_source_type": "client_brief"
+        }
+      ]
+    },
+    "stage3_verification": {
+      "piece_id": "PIECE_02",
+      "claim_audit": [
+        {
+          "claim_id": "P02_C1",
+          "claim_text": "PCI-SIG PCIe 6.0 reaches 64 GT/s per lane using PAM4 modulation, fixed 256-byte FLIT encoding, and lightweight FEC.",
+          "claim_tier": "Tier_1_Public",
+          "verdict": "Correct",
+          "public_source_url": "https://pcisig.com/specifications/pciexpress/",
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Confirmed against PCI-SIG PCI Express 6.0 specification overview."
+        },
+        {
+          "claim_id": "P02_C2",
+          "claim_text": "DeccanThermals priced the DT-G6R2 M.2 vapor-chamber heatsink at INR 3,499.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Fictional product name and INR price stated in PIECE_02 input summary."
+        },
+        {
+          "claim_id": "P02_C3",
+          "claim_text": "DeccanThermals measured controller peak temperatures falling from 84 degrees Celsius to 63 degrees Celsius over 20-minute sustained workloads.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Lab telemetry grounded in PIECE_02 input summary; unverifiable publicly."
+        }
+      ],
+      "originality_check": {
+        "max_4gram_overlap_pct": 10.38,
+        "trademark_or_slogan_flags": [],
+        "originality_pass": true
+      },
+      "license_flags": [],
+      "gate_status": "PASS"
+    },
+    "stage4_final": {
+      "piece_id": "PIECE_02",
+      "client_id": "CLIENT_01",
+      "channel": "LinkedIn",
+      "final_copy": "Next-generation enterprise NVMe controllers face severe thermal throttling well before chassis airflow saturates. The PCI-SIG PCIe 6.0 standard boosts per-lane signaling to 64 GT/s by adopting PAM4 modulation alongside fixed 256-byte FLIT packets and lightweight error correction. Priced at INR 3,499, DeccanThermals' DT-G6R2 vapor-chamber M.2 module dropped controller peak temperatures from 84 degrees Celsius down to 63 degrees Celsius across twenty-minute endurance logs. Server integrators in India deploying dense Gen6 boot arrays can hold full transfer rates without loud high-RPM fans. Review the complete thermal dissipation graph on VoltPulse Media and tell us your rack airflow constraints.\n\nDisclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "unverifiable_claims_summary": [
+        {
+          "claim_id": "P02_C2",
+          "claim_text": "DeccanThermals priced the DT-G6R2 M.2 vapor-chamber heatsink at INR 3,499.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        },
+        {
+          "claim_id": "P02_C3",
+          "claim_text": "DeccanThermals measured controller peak temperatures falling from 84 degrees Celsius to 63 degrees Celsius over 20-minute sustained workloads.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        }
+      ],
+      "originality_score_pct": 10.38,
+      "approval_status": "PENDING_MANAGER_HITL"
+    }
+  },
+  {
+    "piece_id": "PIECE_03",
+    "channel": "LinkedIn",
+    "publish_date": "2027-01-06",
+    "headline": "NammaGrid Ships NG-H40 Smart Energy Gateway Built on Matter 1.4",
+    "stage2_draft": {
+      "piece_id": "PIECE_03",
+      "client_id": "CLIENT_01",
+      "channel": "LinkedIn",
+      "draft_text": "Residential solar and EV loads quickly overwhelm legacy smart-home hubs lacking unified energy schemas. Connectivity Standards Alliance Matter 1.4 adds Home Router and Access Point infrastructure roles plus standardized device definitions covering solar inverters, heat pumps, and vehicle chargers. Priced at INR 12,499, Bengaluru-based NammaGrid shipped its NG-H40 panel controller and commissioned 18 mixed-vendor smart breakers across a Koramangala apartment pilot. Building automation teams gain one vendor-neutral control plane for rooftop solar balancing and load shedding. Examine NammaGrid's commissioning breakdown on VoltPulse Media and comment with your preferred field protocol.",
+      "word_count": 90,
+      "atomic_claims": [
+        {
+          "claim_id": "P03_C1",
+          "claim_text": "CSA Matter 1.4 introduces Home Router and Access Point (HRAP) support and expanded energy management types for solar inverters, heat pumps, and EV chargers.",
+          "claimed_source_type": "public_tech_standard"
+        },
+        {
+          "claim_id": "P03_C2",
+          "claim_text": "NammaGrid launched the NG-H40 panel gateway at INR 12,499.",
+          "claimed_source_type": "client_brief"
+        },
+        {
+          "claim_id": "P03_C3",
+          "claim_text": "NammaGrid commissioned 18 mixed-vendor smart breakers in a Koramangala apartment pilot.",
+          "claimed_source_type": "client_brief"
+        }
+      ]
+    },
+    "stage3_verification": {
+      "piece_id": "PIECE_03",
+      "claim_audit": [
+        {
+          "claim_id": "P03_C1",
+          "claim_text": "CSA Matter 1.4 introduces Home Router and Access Point (HRAP) support and expanded energy management types for solar inverters, heat pumps, and EV chargers.",
+          "claim_tier": "Tier_1_Public",
+          "verdict": "Correct",
+          "public_source_url": "https://csa-iot.org/all-solutions/matter/",
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Confirmed against Connectivity Standards Alliance Matter 1.4 public release features."
+        },
+        {
+          "claim_id": "P03_C2",
+          "claim_text": "NammaGrid launched the NG-H40 panel gateway at INR 12,499.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Fictional Bengaluru vendor, SKU, and INR price stated in PIECE_03 summary."
+        },
+        {
+          "claim_id": "P03_C3",
+          "claim_text": "NammaGrid commissioned 18 mixed-vendor smart breakers in a Koramangala apartment pilot.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Pilot deployment metric grounded in PIECE_03 input summary."
+        }
+      ],
+      "originality_check": {
+        "max_4gram_overlap_pct": 13.68,
+        "trademark_or_slogan_flags": [],
+        "originality_pass": true
+      },
+      "license_flags": [],
+      "gate_status": "PASS"
+    },
+    "stage4_final": {
+      "piece_id": "PIECE_03",
+      "client_id": "CLIENT_01",
+      "channel": "LinkedIn",
+      "final_copy": "Residential solar and EV loads quickly overwhelm legacy smart-home hubs lacking unified energy schemas. Connectivity Standards Alliance Matter 1.4 adds Home Router and Access Point infrastructure roles plus standardized device definitions covering solar inverters, heat pumps, and vehicle chargers. Priced at INR 12,499, Bengaluru-based NammaGrid shipped its NG-H40 panel controller and commissioned 18 mixed-vendor smart breakers across a Koramangala apartment pilot. Building automation teams gain one vendor-neutral control plane for rooftop solar balancing and load shedding. Examine NammaGrid's commissioning breakdown on VoltPulse Media and comment with your preferred field protocol.\n\nDisclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "unverifiable_claims_summary": [
+        {
+          "claim_id": "P03_C2",
+          "claim_text": "NammaGrid launched the NG-H40 panel gateway at INR 12,499.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        },
+        {
+          "claim_id": "P03_C3",
+          "claim_text": "NammaGrid commissioned 18 mixed-vendor smart breakers in a Koramangala apartment pilot.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        }
+      ],
+      "originality_score_pct": 13.68,
+      "approval_status": "PENDING_MANAGER_HITL"
+    }
+  },
+  {
+    "piece_id": "PIECE_04",
+    "channel": "LinkedIn",
+    "publish_date": "2027-01-07",
+    "headline": "Vindhya Compute Releases VC-R23 Industrial Board Compliant with RISC-V RVA23",
+    "stage2_draft": {
+      "piece_id": "PIECE_04",
+      "client_id": "CLIENT_01",
+      "channel": "LinkedIn",
+      "draft_text": "Fragmented ISA extensions have slowed portable Linux software adoption on industrial RISC-V boards for years. Ratified by RISC-V International, the RVA23 profile standardizes mandatory Vector 1.0 and scalar cryptography extensions to establish one predictable binary baseline. Vindhya Compute priced its VC-R23 single-board controller at INR 9,800 across Hyderabad and Bengaluru, achieving 2.4x faster OpenCV edge-detection kernels over its earlier RVA20 design. Factory vision builders can compile vectorized pipelines once without maintaining custom toolchain patches per vendor. Read our RVA23 compiler notes on VoltPulse Media and tell us which libraries you prioritize.",
+      "word_count": 91,
+      "atomic_claims": [
+        {
+          "claim_id": "P04_C1",
+          "claim_text": "The RISC-V RVA23 applications profile mandates Vector 1.0 (RVV 1.0) and scalar cryptography extensions for binary ecosystem portability.",
+          "claimed_source_type": "public_tech_standard"
+        },
+        {
+          "claim_id": "P04_C2",
+          "claim_text": "Vindhya Compute released the VC-R23 industrial SBC at INR 9,800.",
+          "claimed_source_type": "client_brief"
+        },
+        {
+          "claim_id": "P04_C3",
+          "claim_text": "Vindhya Compute measured 2.4x faster OpenCV edge-detection kernels compared with its prior non-vector RVA20 module.",
+          "claimed_source_type": "client_brief"
+        }
+      ]
+    },
+    "stage3_verification": {
+      "piece_id": "PIECE_04",
+      "claim_audit": [
+        {
+          "claim_id": "P04_C1",
+          "claim_text": "The RISC-V RVA23 applications profile mandates Vector 1.0 (RVV 1.0) and scalar cryptography extensions for binary ecosystem portability.",
+          "claim_tier": "Tier_1_Public",
+          "verdict": "Correct",
+          "public_source_url": "https://riscv.org/technical/specifications/",
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Verified against RISC-V International RVA23 profile specification requirements."
+        },
+        {
+          "claim_id": "P04_C2",
+          "claim_text": "Vindhya Compute released the VC-R23 industrial SBC at INR 9,800.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Fictional hardware vendor, model, and INR price stated in PIECE_04 summary."
+        },
+        {
+          "claim_id": "P04_C3",
+          "claim_text": "Vindhya Compute measured 2.4x faster OpenCV edge-detection kernels compared with its prior non-vector RVA20 module.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Internal OpenCV benchmark grounded in PIECE_04 input summary."
+        }
+      ],
+      "originality_check": {
+        "max_4gram_overlap_pct": 10.42,
+        "trademark_or_slogan_flags": [],
+        "originality_pass": true
+      },
+      "license_flags": [],
+      "gate_status": "PASS"
+    },
+    "stage4_final": {
+      "piece_id": "PIECE_04",
+      "client_id": "CLIENT_01",
+      "channel": "LinkedIn",
+      "final_copy": "Fragmented ISA extensions have slowed portable Linux software adoption on industrial RISC-V boards for years. Ratified by RISC-V International, the RVA23 profile standardizes mandatory Vector 1.0 and scalar cryptography extensions to establish one predictable binary baseline. Vindhya Compute priced its VC-R23 single-board controller at INR 9,800 across Hyderabad and Bengaluru, achieving 2.4x faster OpenCV edge-detection kernels over its earlier RVA20 design. Factory vision builders can compile vectorized pipelines once without maintaining custom toolchain patches per vendor. Read our RVA23 compiler notes on VoltPulse Media and tell us which libraries you prioritize.\n\nDisclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "unverifiable_claims_summary": [
+        {
+          "claim_id": "P04_C2",
+          "claim_text": "Vindhya Compute released the VC-R23 industrial SBC at INR 9,800.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        },
+        {
+          "claim_id": "P04_C3",
+          "claim_text": "Vindhya Compute measured 2.4x faster OpenCV edge-detection kernels compared with its prior non-vector RVA20 module.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        }
+      ],
+      "originality_score_pct": 10.42,
+      "approval_status": "PENDING_MANAGER_HITL"
+    }
+  },
+  {
+    "piece_id": "PIECE_05",
+    "channel": "LinkedIn",
+    "publish_date": "2027-01-08",
+    "headline": "Malabar Docks Launches MD-TB5Pro 11-Port Workstation Hub at INR 24,990",
+    "stage2_draft": {
+      "piece_id": "PIECE_05",
+      "client_id": "CLIENT_01",
+      "channel": "LinkedIn",
+      "draft_text": "Multi-monitor CAD setups routinely saturate legacy single-cable workstation hubs when external NVMe arrays copy raw assets. Thunderbolt 5 uses PAM3 signaling to sustain 80 Gbps symmetric throughput and scales to 120 Gbps unidirectional Bandwidth Boost for asymmetric video links. Kochi maker Malabar Docks released its 11-port MD-TB5Pro dock at INR 24,990, driving dual 6K displays alongside a 4.8 GB/s NVMe scratch drive over one uplink. Creative and engineering studios simplify desk cabling without sacrificing external PCIe storage speed. Inspect our port-allocation teardown on VoltPulse Media and share your studio dock setup.",
+      "word_count": 91,
+      "atomic_claims": [
+        {
+          "claim_id": "P05_C1",
+          "claim_text": "Thunderbolt 5 uses PAM3 signaling to provide 80 Gbps bidirectional bandwidth and up to 120 Gbps unidirectional Bandwidth Boost.",
+          "claimed_source_type": "public_tech_standard"
+        },
+        {
+          "claim_id": "P05_C2",
+          "claim_text": "Kochi hardware maker Malabar Docks launched the 11-port MD-TB5Pro hub at INR 24,990.",
+          "claimed_source_type": "client_brief"
+        },
+        {
+          "claim_id": "P05_C3",
+          "claim_text": "Malabar Docks validated dual 6K monitors running with a 4.8 GB/s external NVMe scratch disk over one cable.",
+          "claimed_source_type": "client_brief"
+        }
+      ]
+    },
+    "stage3_verification": {
+      "piece_id": "PIECE_05",
+      "claim_audit": [
+        {
+          "claim_id": "P05_C1",
+          "claim_text": "Thunderbolt 5 uses PAM3 signaling to provide 80 Gbps bidirectional bandwidth and up to 120 Gbps unidirectional Bandwidth Boost.",
+          "claim_tier": "Tier_1_Public",
+          "verdict": "Correct",
+          "public_source_url": "https://www.thunderbolttechnology.net/tech/how-it-works",
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Confirmed against official Thunderbolt 5 technical architecture documentation."
+        },
+        {
+          "claim_id": "P05_C2",
+          "claim_text": "Kochi hardware maker Malabar Docks launched the 11-port MD-TB5Pro hub at INR 24,990.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Fictional Kochi OEM, SKU, and INR retail price grounded in PIECE_05 summary."
+        },
+        {
+          "claim_id": "P05_C3",
+          "claim_text": "Malabar Docks validated dual 6K monitors running with a 4.8 GB/s external NVMe scratch disk over one cable.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Internal validation metric stated in PIECE_05 input summary."
+        }
+      ],
+      "originality_check": {
+        "max_4gram_overlap_pct": 12.5,
+        "trademark_or_slogan_flags": [],
+        "originality_pass": true
+      },
+      "license_flags": [],
+      "gate_status": "PASS"
+    },
+    "stage4_final": {
+      "piece_id": "PIECE_05",
+      "client_id": "CLIENT_01",
+      "channel": "LinkedIn",
+      "final_copy": "Multi-monitor CAD setups routinely saturate legacy single-cable workstation hubs when external NVMe arrays copy raw assets. Thunderbolt 5 uses PAM3 signaling to sustain 80 Gbps symmetric throughput and scales to 120 Gbps unidirectional Bandwidth Boost for asymmetric video links. Kochi maker Malabar Docks released its 11-port MD-TB5Pro dock at INR 24,990, driving dual 6K displays alongside a 4.8 GB/s NVMe scratch drive over one uplink. Creative and engineering studios simplify desk cabling without sacrificing external PCIe storage speed. Inspect our port-allocation teardown on VoltPulse Media and share your studio dock setup.\n\nDisclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "unverifiable_claims_summary": [
+        {
+          "claim_id": "P05_C2",
+          "claim_text": "Kochi hardware maker Malabar Docks launched the 11-port MD-TB5Pro hub at INR 24,990.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        },
+        {
+          "claim_id": "P05_C3",
+          "claim_text": "Malabar Docks validated dual 6K monitors running with a 4.8 GB/s external NVMe scratch disk over one cable.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        }
+      ],
+      "originality_score_pct": 12.5,
+      "approval_status": "PENDING_MANAGER_HITL"
+    }
+  },
+  {
+    "piece_id": "PIECE_06",
+    "channel": "X",
+    "publish_date": "2027-01-11",
+    "headline": "IndusMesh Labs Demos IM-Tag6 Asset Tracker with Bluetooth 6.0 Channel Sounding",
+    "stage2_draft": {
+      "piece_id": "PIECE_06",
+      "client_id": "CLIENT_01",
+      "channel": "X",
+      "draft_text": "Warehouse trackers lose precision inside dense metallic aisles. Bluetooth 6.0 adds Channel Sounding via Phase-Based Ranging and round-trip timing. IndusMesh Labs priced its IM-Tag6 unit at INR 1,899 after 35 cm Peenya floor tests; view VoltPulse logs.",
+      "word_count": 37,
+      "atomic_claims": [
+        {
+          "claim_id": "P06_C1",
+          "claim_text": "Bluetooth Core Specification 6.0 introduces Channel Sounding using Phase-Based Ranging and Round-Trip Time security.",
+          "claimed_source_type": "public_tech_standard"
+        },
+        {
+          "claim_id": "P06_C2",
+          "claim_text": "IndusMesh Labs priced the IM-Tag6 tracker at INR 1,899 and recorded 35 cm median accuracy in Peenya tests.",
+          "claimed_source_type": "client_brief"
+        }
+      ]
+    },
+    "stage3_verification": {
+      "piece_id": "PIECE_06",
+      "claim_audit": [
+        {
+          "claim_id": "P06_C1",
+          "claim_text": "Bluetooth Core Specification 6.0 introduces Channel Sounding using Phase-Based Ranging and Round-Trip Time security.",
+          "claim_tier": "Tier_1_Public",
+          "verdict": "Correct",
+          "public_source_url": "https://www.bluetooth.com/specifications/specs/core-specification-6-0/",
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Confirmed against Bluetooth SIG Core Specification 6.0 Channel Sounding overview."
+        },
+        {
+          "claim_id": "P06_C2",
+          "claim_text": "IndusMesh Labs priced the IM-Tag6 tracker at INR 1,899 and recorded 35 cm median accuracy in Peenya tests.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Fictional startup, INR price, and Peenya test figure grounded in PIECE_06 summary."
+        }
+      ],
+      "originality_check": {
+        "max_4gram_overlap_pct": 10.26,
+        "trademark_or_slogan_flags": [],
+        "originality_pass": true
+      },
+      "license_flags": [],
+      "gate_status": "PASS"
+    },
+    "stage4_final": {
+      "piece_id": "PIECE_06",
+      "client_id": "CLIENT_01",
+      "channel": "X",
+      "final_copy": "Warehouse trackers lose precision inside dense metallic aisles. Bluetooth 6.0 adds Channel Sounding via Phase-Based Ranging and round-trip timing. IndusMesh Labs priced its IM-Tag6 unit at INR 1,899 after 35 cm Peenya floor tests; view VoltPulse logs.\n\nDisclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "unverifiable_claims_summary": [
+        {
+          "claim_id": "P06_C2",
+          "claim_text": "IndusMesh Labs priced the IM-Tag6 tracker at INR 1,899 and recorded 35 cm median accuracy in Peenya tests.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        }
+      ],
+      "originality_score_pct": 10.26,
+      "approval_status": "PENDING_MANAGER_HITL"
+    }
+  },
+  {
+    "piece_id": "PIECE_07",
+    "channel": "X",
+    "publish_date": "2027-01-12",
+    "headline": "Sahyadri Power Debuts SP-240G 240W GaN Charger at INR 6,490",
+    "stage2_draft": {
+      "piece_id": "PIECE_07",
+      "client_id": "CLIENT_01",
+      "channel": "X",
+      "draft_text": "Mobile CAD engineers still pack heavy proprietary bricks on work trips. USB-C PD 3.1 EPR delivers 240W via 48V 5A certified cables. Sahyadri Power priced its SP-240G GaN unit at INR 6,490 hitting 93.4 percent efficiency; read VoltPulse notes.",
+      "word_count": 39,
+      "atomic_claims": [
+        {
+          "claim_id": "P07_C1",
+          "claim_text": "USB-IF USB Power Delivery 3.1 Extended Power Range supports up to 240W at 48V and 5A over certified cables.",
+          "claimed_source_type": "public_tech_standard"
+        },
+        {
+          "claim_id": "P07_C2",
+          "claim_text": "Pune firm Sahyadri Power launched the SP-240G GaN charger at INR 6,490 with 93.4 percent peak lab efficiency.",
+          "claimed_source_type": "client_brief"
+        }
+      ]
+    },
+    "stage3_verification": {
+      "piece_id": "PIECE_07",
+      "claim_audit": [
+        {
+          "claim_id": "P07_C1",
+          "claim_text": "USB-IF USB Power Delivery 3.1 Extended Power Range supports up to 240W at 48V and 5A over certified cables.",
+          "claim_tier": "Tier_1_Public",
+          "verdict": "Correct",
+          "public_source_url": "https://www.usb.org/usb-charger-pd",
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Confirmed against USB-IF USB Power Delivery 3.1 specification summary."
+        },
+        {
+          "claim_id": "P07_C2",
+          "claim_text": "Pune firm Sahyadri Power launched the SP-240G GaN charger at INR 6,490 with 93.4 percent peak lab efficiency.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Fictional startup, INR price, and lab efficiency metric grounded in PIECE_07 summary."
+        }
+      ],
+      "originality_check": {
+        "max_4gram_overlap_pct": 4.88,
+        "trademark_or_slogan_flags": [],
+        "originality_pass": true
+      },
+      "license_flags": [],
+      "gate_status": "PASS"
+    },
+    "stage4_final": {
+      "piece_id": "PIECE_07",
+      "client_id": "CLIENT_01",
+      "channel": "X",
+      "final_copy": "Mobile CAD engineers still pack heavy proprietary bricks on work trips. USB-C PD 3.1 EPR delivers 240W via 48V 5A certified cables. Sahyadri Power priced its SP-240G GaN unit at INR 6,490 hitting 93.4 percent efficiency; read VoltPulse notes.\n\nDisclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "unverifiable_claims_summary": [
+        {
+          "claim_id": "P07_C2",
+          "claim_text": "Pune firm Sahyadri Power launched the SP-240G GaN charger at INR 6,490 with 93.4 percent peak lab efficiency.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        }
+      ],
+      "originality_score_pct": 4.88,
+      "approval_status": "PENDING_MANAGER_HITL"
+    }
+  },
+  {
+    "piece_id": "PIECE_08",
+    "channel": "X",
+    "publish_date": "2027-01-13",
+    "headline": "Hoysala Embedded Announces HE-V9 Vision Module with 8533 MT/s LPDDR5X",
+    "stage2_draft": {
+      "piece_id": "PIECE_08",
+      "client_id": "CLIENT_01",
+      "channel": "X",
+      "draft_text": "Drone vision stacks stall quickly when off-chip memory throttles frame buffers. JEDEC JESD209-5B LPDDR5X reaches 8533 MT/s per pin for tight envelopes. Hoysala Embedded priced the HE-V9 module at INR 15,200 running 14W under 4K tracking; check VoltPulse brief.",
+      "word_count": 39,
+      "atomic_claims": [
+        {
+          "claim_id": "P08_C1",
+          "claim_text": "JEDEC JESD209-5B LPDDR5X supports peak data rates up to 8533 MT/s per pin.",
+          "claimed_source_type": "public_tech_standard"
+        },
+        {
+          "claim_id": "P08_C2",
+          "claim_text": "Mysuru-based Hoysala Embedded priced the HE-V9 module at INR 15,200 and sustained 14W board power during 4K object tracking.",
+          "claimed_source_type": "client_brief"
+        }
+      ]
+    },
+    "stage3_verification": {
+      "piece_id": "PIECE_08",
+      "claim_audit": [
+        {
+          "claim_id": "P08_C1",
+          "claim_text": "JEDEC JESD209-5B LPDDR5X supports peak data rates up to 8533 MT/s per pin.",
+          "claim_tier": "Tier_1_Public",
+          "verdict": "Correct",
+          "public_source_url": "https://www.jedec.org/standards-documents/docs/jesd209-5b",
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Verified against JEDEC JESD209-5B LPDDR5X specification."
+        },
+        {
+          "claim_id": "P08_C2",
+          "claim_text": "Mysuru-based Hoysala Embedded priced the HE-V9 module at INR 15,200 and sustained 14W board power during 4K object tracking.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Fictional vendor, pricing, and power telemetry stated in PIECE_08 summary."
+        }
+      ],
+      "originality_check": {
+        "max_4gram_overlap_pct": 12.2,
+        "trademark_or_slogan_flags": [],
+        "originality_pass": true
+      },
+      "license_flags": [],
+      "gate_status": "PASS"
+    },
+    "stage4_final": {
+      "piece_id": "PIECE_08",
+      "client_id": "CLIENT_01",
+      "channel": "X",
+      "final_copy": "Drone vision stacks stall quickly when off-chip memory throttles frame buffers. JEDEC JESD209-5B LPDDR5X reaches 8533 MT/s per pin for tight envelopes. Hoysala Embedded priced the HE-V9 module at INR 15,200 running 14W under 4K tracking; check VoltPulse brief.\n\nDisclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "unverifiable_claims_summary": [
+        {
+          "claim_id": "P08_C2",
+          "claim_text": "Mysuru-based Hoysala Embedded priced the HE-V9 module at INR 15,200 and sustained 14W board power during 4K object tracking.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        }
+      ],
+      "originality_score_pct": 12.2,
+      "approval_status": "PENDING_MANAGER_HITL"
+    }
+  },
+  {
+    "piece_id": "PIECE_09",
+    "channel": "X",
+    "publish_date": "2027-01-14",
+    "headline": "Coromandel Coil Launches CC-Q15 Machined Qi2 Desk Charger at INR 2,799",
+    "stage2_draft": {
+      "piece_id": "PIECE_09",
+      "client_id": "CLIENT_01",
+      "channel": "X",
+      "draft_text": "Drifting coils on wireless desk pads quietly degrade lithium battery longevity. WPC Qi2 standardizes 15W charging via its Magnetic Power Profile. Chennai startup Coromandel Coil ships the INR 2,799 CC-Q15 dock keeping backplates below 37C; see VoltPulse data.",
+      "word_count": 38,
+      "atomic_claims": [
+        {
+          "claim_id": "P09_C1",
+          "claim_text": "Wireless Power Consortium Qi2 uses the Magnetic Power Profile to deliver 15W aligned wireless charging.",
+          "claimed_source_type": "public_tech_standard"
+        },
+        {
+          "claim_id": "P09_C2",
+          "claim_text": "Chennai startup Coromandel Coil sells the CC-Q15 aluminum charger at INR 2,799 and kept phone backplates below 37 degrees Celsius in 32-degree rooms.",
+          "claimed_source_type": "client_brief"
+        }
+      ]
+    },
+    "stage3_verification": {
+      "piece_id": "PIECE_09",
+      "claim_audit": [
+        {
+          "claim_id": "P09_C1",
+          "claim_text": "Wireless Power Consortium Qi2 uses the Magnetic Power Profile to deliver 15W aligned wireless charging.",
+          "claim_tier": "Tier_1_Public",
+          "verdict": "Correct",
+          "public_source_url": "https://www.wirelesspowerconsortium.com/qi2/",
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Confirmed against WPC Qi2 Magnetic Power Profile public specification."
+        },
+        {
+          "claim_id": "P09_C2",
+          "claim_text": "Chennai startup Coromandel Coil sells the CC-Q15 aluminum charger at INR 2,799 and kept phone backplates below 37 degrees Celsius in 32-degree rooms.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Fictional startup, INR price, and thermal result stated in PIECE_09 summary."
+        }
+      ],
+      "originality_check": {
+        "max_4gram_overlap_pct": 0.0,
+        "trademark_or_slogan_flags": [],
+        "originality_pass": true
+      },
+      "license_flags": [],
+      "gate_status": "PASS"
+    },
+    "stage4_final": {
+      "piece_id": "PIECE_09",
+      "client_id": "CLIENT_01",
+      "channel": "X",
+      "final_copy": "Drifting coils on wireless desk pads quietly degrade lithium battery longevity. WPC Qi2 standardizes 15W charging via its Magnetic Power Profile. Chennai startup Coromandel Coil ships the INR 2,799 CC-Q15 dock keeping backplates below 37C; see VoltPulse data.\n\nDisclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "unverifiable_claims_summary": [
+        {
+          "claim_id": "P09_C2",
+          "claim_text": "Chennai startup Coromandel Coil sells the CC-Q15 aluminum charger at INR 2,799 and kept phone backplates below 37 degrees Celsius in 32-degree rooms.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        }
+      ],
+      "originality_score_pct": 0.0,
+      "approval_status": "PENDING_MANAGER_HITL"
+    }
+  },
+  {
+    "piece_id": "PIECE_10",
+    "channel": "X",
+    "publish_date": "2027-01-15",
+    "headline": "Banyan IoT Releases BI-BR4 DIN-Rail Border Router Supporting Thread 1.4",
+    "stage2_draft": {
+      "piece_id": "PIECE_10",
+      "client_id": "CLIENT_01",
+      "channel": "X",
+      "draft_text": "Commercial HVAC meshes stall when rival border routers keep separate keys. Thread 1.4 unifies credential exchange and adds link telemetry. Banyan IoT priced its BI-BR4 router at INR 7,950 cutting setup down to 90 seconds; check VoltPulse report.",
+      "word_count": 38,
+      "atomic_claims": [
+        {
+          "claim_id": "P10_C1",
+          "claim_text": "Thread 1.4 adds standardized credential sharing and enhanced border router path telemetry.",
+          "claimed_source_type": "public_tech_standard"
+        },
+        {
+          "claim_id": "P10_C2",
+          "claim_text": "Banyan IoT priced its BI-BR4 DIN-rail border router at INR 7,950 and cut commissioning from 14 minutes to 90 seconds.",
+          "claimed_source_type": "client_brief"
+        }
+      ]
+    },
+    "stage3_verification": {
+      "piece_id": "PIECE_10",
+      "claim_audit": [
+        {
+          "claim_id": "P10_C1",
+          "claim_text": "Thread 1.4 adds standardized credential sharing and enhanced border router path telemetry.",
+          "claim_tier": "Tier_1_Public",
+          "verdict": "Correct",
+          "public_source_url": "https://www.threadgroup.org/What-is-Thread/Thread-Benefits",
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Confirmed against Thread Group Thread 1.4 public feature summary."
+        },
+        {
+          "claim_id": "P10_C2",
+          "claim_text": "Banyan IoT priced its BI-BR4 DIN-rail border router at INR 7,950 and cut commissioning from 14 minutes to 90 seconds.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Fictional Bengaluru vendor, SKU, pricing, and commissioning metric grounded in PIECE_10 summary."
+        }
+      ],
+      "originality_check": {
+        "max_4gram_overlap_pct": 13.16,
+        "trademark_or_slogan_flags": [],
+        "originality_pass": true
+      },
+      "license_flags": [],
+      "gate_status": "PASS"
+    },
+    "stage4_final": {
+      "piece_id": "PIECE_10",
+      "client_id": "CLIENT_01",
+      "channel": "X",
+      "final_copy": "Commercial HVAC meshes stall when rival border routers keep separate keys. Thread 1.4 unifies credential exchange and adds link telemetry. Banyan IoT priced its BI-BR4 router at INR 7,950 cutting setup down to 90 seconds; check VoltPulse report.\n\nDisclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "unverifiable_claims_summary": [
+        {
+          "claim_id": "P10_C2",
+          "claim_text": "Banyan IoT priced its BI-BR4 DIN-rail border router at INR 7,950 and cut commissioning from 14 minutes to 90 seconds.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        }
+      ],
+      "originality_score_pct": 13.16,
+      "approval_status": "PENDING_MANAGER_HITL"
+    }
+  },
+  {
+    "piece_id": "PIECE_11",
+    "channel": "Newsletter",
+    "publish_date": "2027-01-18",
+    "headline": "Mysuru Photonics Intros MP-D21 DisplayPort 2.1 UHBR20 Scaler Reference Board",
+    "stage2_draft": {
+      "piece_id": "PIECE_11",
+      "client_id": "CLIENT_01",
+      "channel": "Newsletter",
+      "draft_text": "High-refresh surgical and broadcast displays struggle when compression artifacts distort sub-pixel edges. Under VESA DisplayPort 2.1, UHBR20 signaling delivers 80 Gbps gross link rate and 77.37 Gbps payload throughput using 128b/132b channel coding. Mysuru Photonics priced its MP-D21 scaler evaluation board at INR 42,000 and verified uncompressed 4K 240Hz 10-bit RGB video over a one-meter DP80 passive cable. Domestic monitor manufacturers can validate lossless timing pipelines locally without importing reference scalers. Inspect the timing register capture in Monday's VoltPulse Media hardware dispatch.",
+      "word_count": 82,
+      "atomic_claims": [
+        {
+          "claim_id": "P11_C1",
+          "claim_text": "VESA DisplayPort 2.1 UHBR20 delivers 80 Gbps total link bandwidth and 77.37 Gbps payload via 128b/132b channel coding.",
+          "claimed_source_type": "public_tech_standard"
+        },
+        {
+          "claim_id": "P11_C2",
+          "claim_text": "Mysuru Photonics introduced the MP-D21 evaluation scaler board at INR 42,000.",
+          "claimed_source_type": "client_brief"
+        },
+        {
+          "claim_id": "P11_C3",
+          "claim_text": "Mysuru Photonics drove uncompressed 4K 240Hz 10-bit RGB output across a certified 1-meter DP80 passive cable.",
+          "claimed_source_type": "client_brief"
+        }
+      ]
+    },
+    "stage3_verification": {
+      "piece_id": "PIECE_11",
+      "claim_audit": [
+        {
+          "claim_id": "P11_C1",
+          "claim_text": "VESA DisplayPort 2.1 UHBR20 delivers 80 Gbps total link bandwidth and 77.37 Gbps payload via 128b/132b channel coding.",
+          "claim_tier": "Tier_1_Public",
+          "verdict": "Correct",
+          "public_source_url": "https://www.vesa.org/featured-articles/vesa-releases-displayport-2-1-specification/",
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Confirmed against VESA DisplayPort 2.1 press specification details."
+        },
+        {
+          "claim_id": "P11_C2",
+          "claim_text": "Mysuru Photonics introduced the MP-D21 evaluation scaler board at INR 42,000.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Fictional vendor, model, and INR price grounded in PIECE_11 summary."
+        },
+        {
+          "claim_id": "P11_C3",
+          "claim_text": "Mysuru Photonics drove uncompressed 4K 240Hz 10-bit RGB output across a certified 1-meter DP80 passive cable.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Lab verification result stated in PIECE_11 summary; unverifiable publicly."
+        }
+      ],
+      "originality_check": {
+        "max_4gram_overlap_pct": 12.36,
+        "trademark_or_slogan_flags": [],
+        "originality_pass": true
+      },
+      "license_flags": [],
+      "gate_status": "PASS"
+    },
+    "stage4_final": {
+      "piece_id": "PIECE_11",
+      "client_id": "CLIENT_01",
+      "channel": "Newsletter",
+      "final_copy": "High-refresh surgical and broadcast displays struggle when compression artifacts distort sub-pixel edges. Under VESA DisplayPort 2.1, UHBR20 signaling delivers 80 Gbps gross link rate and 77.37 Gbps payload throughput using 128b/132b channel coding. Mysuru Photonics priced its MP-D21 scaler evaluation board at INR 42,000 and verified uncompressed 4K 240Hz 10-bit RGB video over a one-meter DP80 passive cable. Domestic monitor manufacturers can validate lossless timing pipelines locally without importing reference scalers. Inspect the timing register capture in Monday's VoltPulse Media hardware dispatch.\n\nDisclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "unverifiable_claims_summary": [
+        {
+          "claim_id": "P11_C2",
+          "claim_text": "Mysuru Photonics introduced the MP-D21 evaluation scaler board at INR 42,000.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        },
+        {
+          "claim_id": "P11_C3",
+          "claim_text": "Mysuru Photonics drove uncompressed 4K 240Hz 10-bit RGB output across a certified 1-meter DP80 passive cable.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        }
+      ],
+      "originality_score_pct": 12.36,
+      "approval_status": "PENDING_MANAGER_HITL"
+    }
+  },
+  {
+    "piece_id": "PIECE_12",
+    "channel": "Newsletter",
+    "publish_date": "2027-01-19",
+    "headline": "Cauvery Flash Qualifies CF-U40 Automotive UFS 4.0 Storage Module",
+    "stage2_draft": {
+      "piece_id": "PIECE_12",
+      "client_id": "CLIENT_01",
+      "channel": "Newsletter",
+      "draft_text": "In-vehicle infotainment rigs demand reliable storage speeds across brutal cabin heat where standard chips fail. Implementing JEDEC JESD220F UFS 4.0 atop MIPI M-PHY v5.0 physical lanes pushes peak sequential reads to 4200 MB/s. Priced at INR 4,850 per unit across thousand-piece reels, Bengaluru packager Cauvery Flash qualified its CF-U40 module sustaining 4,050 MB/s reads from minus 40C up to 105C. Indian EV cockpit teams gain domestic automotive flash qualification without thermal throttling risks. Review the complete thermal endurance report in Tuesday's VoltPulse Media dispatch.",
+      "word_count": 84,
+      "atomic_claims": [
+        {
+          "claim_id": "P12_C1",
+          "claim_text": "JEDEC JESD220F (UFS 4.0) over MIPI M-PHY v5.0 supports sequential read speeds up to 4200 MB/s.",
+          "claimed_source_type": "public_tech_standard"
+        },
+        {
+          "claim_id": "P12_C2",
+          "claim_text": "Cauvery Flash sampled the CF-U40 automotive storage module at INR 4,850 per unit in 1,000-unit OEM reels.",
+          "claimed_source_type": "client_brief"
+        },
+        {
+          "claim_id": "P12_C3",
+          "claim_text": "Cauvery Flash logged 4,050 MB/s sustained reads across -40 to 105 degrees Celsius chamber cycles.",
+          "claimed_source_type": "client_brief"
+        }
+      ]
+    },
+    "stage3_verification": {
+      "piece_id": "PIECE_12",
+      "claim_audit": [
+        {
+          "claim_id": "P12_C1",
+          "claim_text": "JEDEC JESD220F (UFS 4.0) over MIPI M-PHY v5.0 supports sequential read speeds up to 4200 MB/s.",
+          "claim_tier": "Tier_1_Public",
+          "verdict": "Correct",
+          "public_source_url": "https://www.jedec.org/standards-documents/docs/jesd220f",
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Confirmed against JEDEC JESD220F UFS 4.0 standard summary."
+        },
+        {
+          "claim_id": "P12_C2",
+          "claim_text": "Cauvery Flash sampled the CF-U40 automotive storage module at INR 4,850 per unit in 1,000-unit OEM reels.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Fictional Bengaluru memory packager, SKU, and pricing grounded in PIECE_12 summary."
+        },
+        {
+          "claim_id": "P12_C3",
+          "claim_text": "Cauvery Flash logged 4,050 MB/s sustained reads across -40 to 105 degrees Celsius chamber cycles.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Chamber test benchmark stated in PIECE_12 input summary."
+        }
+      ],
+      "originality_check": {
+        "max_4gram_overlap_pct": 7.61,
+        "trademark_or_slogan_flags": [],
+        "originality_pass": true
+      },
+      "license_flags": [],
+      "gate_status": "PASS"
+    },
+    "stage4_final": {
+      "piece_id": "PIECE_12",
+      "client_id": "CLIENT_01",
+      "channel": "Newsletter",
+      "final_copy": "In-vehicle infotainment rigs demand reliable storage speeds across brutal cabin heat where standard chips fail. Implementing JEDEC JESD220F UFS 4.0 atop MIPI M-PHY v5.0 physical lanes pushes peak sequential reads to 4200 MB/s. Priced at INR 4,850 per unit across thousand-piece reels, Bengaluru packager Cauvery Flash qualified its CF-U40 module sustaining 4,050 MB/s reads from minus 40C up to 105C. Indian EV cockpit teams gain domestic automotive flash qualification without thermal throttling risks. Review the complete thermal endurance report in Tuesday's VoltPulse Media dispatch.\n\nDisclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "unverifiable_claims_summary": [
+        {
+          "claim_id": "P12_C2",
+          "claim_text": "Cauvery Flash sampled the CF-U40 automotive storage module at INR 4,850 per unit in 1,000-unit OEM reels.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        },
+        {
+          "claim_id": "P12_C3",
+          "claim_text": "Cauvery Flash logged 4,050 MB/s sustained reads across -40 to 105 degrees Celsius chamber cycles.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        }
+      ],
+      "originality_score_pct": 7.61,
+      "approval_status": "PENDING_MANAGER_HITL"
+    }
+  },
+  {
+    "piece_id": "PIECE_13",
+    "channel": "Newsletter",
+    "publish_date": "2027-01-20",
+    "headline": "Tungabhadra Core Ships TC-A92 Edge Server Blade with ARMv9.2-A CCA",
+    "stage2_draft": {
+      "piece_id": "PIECE_13",
+      "client_id": "CLIENT_01",
+      "channel": "Newsletter",
+      "draft_text": "Sovereign telecom and fintech edge nodes must isolate model weights from untrusted hypervisor layers. Built on ARMv9.2-A, modern server silicon integrates Scalable Vector Extension 2 alongside Arm Confidential Compute Architecture Realms to enforce hardware-level memory protection. Tungabhadra Core shipped its TC-A92 micro-server blade from Bengaluru at INR 68,000, recording under 4 percent enclave latency penalty during encrypted inference runs. Regional cloud architects can deploy confidential edge nodes without expensive external accelerator cards. Review the enclave profiling benchmark in Wednesday's VoltPulse Media newsletter.",
+      "word_count": 82,
+      "atomic_claims": [
+        {
+          "claim_id": "P13_C1",
+          "claim_text": "ARMv9.2-A incorporates Scalable Vector Extension 2 (SVE2) and Arm Confidential Compute Architecture (CCA) Realms for hardware-isolated memory encryption.",
+          "claimed_source_type": "public_tech_standard"
+        },
+        {
+          "claim_id": "P13_C2",
+          "claim_text": "Tungabhadra Core launched the TC-A92 edge blade at INR 68,000 and measured under 4 percent enclave latency overhead.",
+          "claimed_source_type": "client_brief"
+        }
+      ]
+    },
+    "stage3_verification": {
+      "piece_id": "PIECE_13",
+      "claim_audit": [
+        {
+          "claim_id": "P13_C1",
+          "claim_text": "ARMv9.2-A incorporates Scalable Vector Extension 2 (SVE2) and Arm Confidential Compute Architecture (CCA) Realms for hardware-isolated memory encryption.",
+          "claim_tier": "Tier_1_Public",
+          "verdict": "Correct",
+          "public_source_url": "https://www.arm.com/architecture/cpu",
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Confirmed against Arm v9-A CPU architecture documentation for SVE2 and CCA."
+        },
+        {
+          "claim_id": "P13_C2",
+          "claim_text": "Tungabhadra Core launched the TC-A92 edge blade at INR 68,000 and measured under 4 percent enclave latency overhead.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Fictional Bengaluru systems builder, pricing, and enclave metric stated in PIECE_13 summary."
+        }
+      ],
+      "originality_check": {
+        "max_4gram_overlap_pct": 9.3,
+        "trademark_or_slogan_flags": [],
+        "originality_pass": true
+      },
+      "license_flags": [],
+      "gate_status": "PASS"
+    },
+    "stage4_final": {
+      "piece_id": "PIECE_13",
+      "client_id": "CLIENT_01",
+      "channel": "Newsletter",
+      "final_copy": "Sovereign telecom and fintech edge nodes must isolate model weights from untrusted hypervisor layers. Built on ARMv9.2-A, modern server silicon integrates Scalable Vector Extension 2 alongside Arm Confidential Compute Architecture Realms to enforce hardware-level memory protection. Tungabhadra Core shipped its TC-A92 micro-server blade from Bengaluru at INR 68,000, recording under 4 percent enclave latency penalty during encrypted inference runs. Regional cloud architects can deploy confidential edge nodes without expensive external accelerator cards. Review the enclave profiling benchmark in Wednesday's VoltPulse Media newsletter.\n\nDisclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "unverifiable_claims_summary": [
+        {
+          "claim_id": "P13_C2",
+          "claim_text": "Tungabhadra Core launched the TC-A92 edge blade at INR 68,000 and measured under 4 percent enclave latency overhead.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        }
+      ],
+      "originality_score_pct": 9.3,
+      "approval_status": "PENDING_MANAGER_HITL"
+    }
+  },
+  {
+    "piece_id": "PIECE_14",
+    "channel": "Newsletter",
+    "publish_date": "2027-01-21",
+    "headline": "Godavari Arrays Unveils GA-Z20 Zoned NVMe 2.0 JBOF Appliance at INR 1,45,000",
+    "stage2_draft": {
+      "piece_id": "PIECE_14",
+      "client_id": "CLIENT_01",
+      "channel": "Newsletter",
+      "draft_text": "Random garbage collection inside conventional SSDs shortens drive lifespans during heavy AI dataset ingestion. The NVMe 2.0 specification standardizes Zoned Namespaces and TCP-based NVMe over Fabrics so host software aligns writes straight to physical flash erase boundaries. Hyderabad startup Godavari Arrays priced its 2U GA-Z20 appliance at INR 1,45,000, cutting drive write amplification from 2.8 down to 1.2 in a Bengaluru media pilot. Storage teams reduce QLC replacement budgets while keeping predictable tail latency across TCP fabrics. Check the ZNS block-trace chart in Thursday's VoltPulse Media issue.",
+      "word_count": 87,
+      "atomic_claims": [
+        {
+          "claim_id": "P14_C1",
+          "claim_text": "NVMe 2.0 includes Zoned Namespaces (ZNS) and NVMe over Fabrics (NVMe-oF) TCP transport to align writes with flash erase blocks.",
+          "claimed_source_type": "public_tech_standard"
+        },
+        {
+          "claim_id": "P14_C2",
+          "claim_text": "Godavari Arrays introduced the GA-Z20 2U JBOF appliance at INR 1,45,000.",
+          "claimed_source_type": "client_brief"
+        },
+        {
+          "claim_id": "P14_C3",
+          "claim_text": "A Bengaluru media pilot lowered SSD write amplification factor from 2.8 to 1.2 on the GA-Z20.",
+          "claimed_source_type": "client_brief"
+        }
+      ]
+    },
+    "stage3_verification": {
+      "piece_id": "PIECE_14",
+      "claim_audit": [
+        {
+          "claim_id": "P14_C1",
+          "claim_text": "NVMe 2.0 includes Zoned Namespaces (ZNS) and NVMe over Fabrics (NVMe-oF) TCP transport to align writes with flash erase blocks.",
+          "claim_tier": "Tier_1_Public",
+          "verdict": "Correct",
+          "public_source_url": "https://nvmexpress.org/specification/nvm-express-base-specification/",
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Confirmed against NVM Express 2.0 family specifications."
+        },
+        {
+          "claim_id": "P14_C2",
+          "claim_text": "Godavari Arrays introduced the GA-Z20 2U JBOF appliance at INR 1,45,000.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Fictional Hyderabad storage vendor, SKU, and INR price stated in PIECE_14 summary."
+        },
+        {
+          "claim_id": "P14_C3",
+          "claim_text": "A Bengaluru media pilot lowered SSD write amplification factor from 2.8 to 1.2 on the GA-Z20.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Pilot write-amplification metric grounded in PIECE_14 summary."
+        }
+      ],
+      "originality_check": {
+        "max_4gram_overlap_pct": 4.3,
+        "trademark_or_slogan_flags": [],
+        "originality_pass": true
+      },
+      "license_flags": [],
+      "gate_status": "PASS"
+    },
+    "stage4_final": {
+      "piece_id": "PIECE_14",
+      "client_id": "CLIENT_01",
+      "channel": "Newsletter",
+      "final_copy": "Random garbage collection inside conventional SSDs shortens drive lifespans during heavy AI dataset ingestion. The NVMe 2.0 specification standardizes Zoned Namespaces and TCP-based NVMe over Fabrics so host software aligns writes straight to physical flash erase boundaries. Hyderabad startup Godavari Arrays priced its 2U GA-Z20 appliance at INR 1,45,000, cutting drive write amplification from 2.8 down to 1.2 in a Bengaluru media pilot. Storage teams reduce QLC replacement budgets while keeping predictable tail latency across TCP fabrics. Check the ZNS block-trace chart in Thursday's VoltPulse Media issue.\n\nDisclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "unverifiable_claims_summary": [
+        {
+          "claim_id": "P14_C2",
+          "claim_text": "Godavari Arrays introduced the GA-Z20 2U JBOF appliance at INR 1,45,000.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        },
+        {
+          "claim_id": "P14_C3",
+          "claim_text": "A Bengaluru media pilot lowered SSD write amplification factor from 2.8 to 1.2 on the GA-Z20.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        }
+      ],
+      "originality_score_pct": 4.3,
+      "approval_status": "PENDING_MANAGER_HITL"
+    }
+  },
+  {
+    "piece_id": "PIECE_15",
+    "channel": "Newsletter",
+    "publish_date": "2027-01-22",
+    "headline": "Periyar Semiconductors Samples PS-650E 650V E-Mode GaN Power Stage",
+    "stage2_draft": {
+      "piece_id": "PIECE_15",
+      "client_id": "CLIENT_01",
+      "channel": "Newsletter",
+      "draft_text": "Megahertz solar micro-inverters choke on silicon reverse-recovery losses long before inductors overheat. Under JEDEC JC-70 reliability test guidelines, enhancement-mode Gallium Nitride transistors remove reverse-recovery charge compared with superjunction MOSFETs. Coimbatore designer Periyar Semiconductors priced PS-650E 650V sample packs at INR 1,150, logging 98.6 percent inverter stage efficiency while switching at 1.2 MHz. Power-electronics startups gain smaller passive filter footprints for rooftop string hardware. Inspect the switching waveform overlay in Friday's VoltPulse Media digest.",
+      "word_count": 73,
+      "atomic_claims": [
+        {
+          "claim_id": "P15_C1",
+          "claim_text": "Under JEDEC JC-70 GaN guidelines, enhancement-mode GaN transistors eliminate reverse-recovery charge relative to silicon superjunction MOSFETs.",
+          "claimed_source_type": "public_tech_standard"
+        },
+        {
+          "claim_id": "P15_C2",
+          "claim_text": "Coimbatore-based Periyar Semiconductors released PS-650E 650V GaN sample packs at INR 1,150 and recorded 98.6 percent efficiency at 1.2 MHz.",
+          "claimed_source_type": "client_brief"
+        }
+      ]
+    },
+    "stage3_verification": {
+      "piece_id": "PIECE_15",
+      "claim_audit": [
+        {
+          "claim_id": "P15_C1",
+          "claim_text": "Under JEDEC JC-70 GaN guidelines, enhancement-mode GaN transistors eliminate reverse-recovery charge relative to silicon superjunction MOSFETs.",
+          "claim_tier": "Tier_1_Public",
+          "verdict": "Correct",
+          "public_source_url": "https://www.jedec.org/committees/jc-70",
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Confirmed against JEDEC JC-70 Wide Bandgap Power Electronic Conversion Semiconductor committee scope."
+        },
+        {
+          "claim_id": "P15_C2",
+          "claim_text": "Coimbatore-based Periyar Semiconductors released PS-650E 650V GaN sample packs at INR 1,150 and recorded 98.6 percent efficiency at 1.2 MHz.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Fictional Coimbatore semiconductor firm, pricing, and efficiency metric grounded in PIECE_15 summary."
+        }
+      ],
+      "originality_check": {
+        "max_4gram_overlap_pct": 12.35,
+        "trademark_or_slogan_flags": [],
+        "originality_pass": true
+      },
+      "license_flags": [],
+      "gate_status": "PASS"
+    },
+    "stage4_final": {
+      "piece_id": "PIECE_15",
+      "client_id": "CLIENT_01",
+      "channel": "Newsletter",
+      "final_copy": "Megahertz solar micro-inverters choke on silicon reverse-recovery losses long before inductors overheat. Under JEDEC JC-70 reliability test guidelines, enhancement-mode Gallium Nitride transistors remove reverse-recovery charge compared with superjunction MOSFETs. Coimbatore designer Periyar Semiconductors priced PS-650E 650V sample packs at INR 1,150, logging 98.6 percent inverter stage efficiency while switching at 1.2 MHz. Power-electronics startups gain smaller passive filter footprints for rooftop string hardware. Inspect the switching waveform overlay in Friday's VoltPulse Media digest.\n\nDisclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "unverifiable_claims_summary": [
+        {
+          "claim_id": "P15_C2",
+          "claim_text": "Coimbatore-based Periyar Semiconductors released PS-650E 650V GaN sample packs at INR 1,150 and recorded 98.6 percent efficiency at 1.2 MHz.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        }
+      ],
+      "originality_score_pct": 12.35,
+      "approval_status": "PENDING_MANAGER_HITL"
+    }
+  },
+  {
+    "piece_id": "PIECE_16",
+    "channel": "Product_Blurb",
+    "publish_date": "2027-01-25",
+    "headline": "Konkan Display Releases KD-H21A 4K120 Field Monitor with HDMI 2.1a SBTM",
+    "stage2_draft": {
+      "piece_id": "PIECE_16",
+      "client_id": "CLIENT_01",
+      "channel": "Product_Blurb",
+      "draft_text": "On-set colorists waste precious shoot minutes swapping LUT tables across mismatched camera feeds. Built around HDMI 2.1a, the panel supports 48 Gbps Fixed Rate Link video alongside Source-Based Tone Mapping for automatic HDR adaptation. Priced at INR 34,500, Pune-engineered Konkan Display KD-H21A ships as a 17-inch 4K120 field reference unit requiring zero manual tone-curve toggling. Production crews keep accurate highlight roll-off straight from cinema bodies. View full KD-H21A connector specs on VoltPulse Media.",
+      "word_count": 73,
+      "atomic_claims": [
+        {
+          "claim_id": "P16_C1",
+          "claim_text": "HDMI 2.1a supports 48 Gbps Fixed Rate Link (FRL) bandwidth and Source-Based Tone Mapping (SBTM).",
+          "claimed_source_type": "public_tech_standard"
+        },
+        {
+          "claim_id": "P16_C2",
+          "claim_text": "Pune startup Konkan Display priced the KD-H21A 17-inch 4K120 field monitor at INR 34,500.",
+          "claimed_source_type": "client_brief"
+        }
+      ]
+    },
+    "stage3_verification": {
+      "piece_id": "PIECE_16",
+      "claim_audit": [
+        {
+          "claim_id": "P16_C1",
+          "claim_text": "HDMI 2.1a supports 48 Gbps Fixed Rate Link (FRL) bandwidth and Source-Based Tone Mapping (SBTM).",
+          "claim_tier": "Tier_1_Public",
+          "verdict": "Correct",
+          "public_source_url": "https://www.hdmi.org/spec/hdmi2_1",
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Confirmed against HDMI Forum HDMI 2.1a public specification overview."
+        },
+        {
+          "claim_id": "P16_C2",
+          "claim_text": "Pune startup Konkan Display priced the KD-H21A 17-inch 4K120 field monitor at INR 34,500.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Fictional Pune monitor brand, model, and INR price stated in PIECE_16 summary."
+        }
+      ],
+      "originality_check": {
+        "max_4gram_overlap_pct": 5.0,
+        "trademark_or_slogan_flags": [],
+        "originality_pass": true
+      },
+      "license_flags": [],
+      "gate_status": "PASS"
+    },
+    "stage4_final": {
+      "piece_id": "PIECE_16",
+      "client_id": "CLIENT_01",
+      "channel": "Product_Blurb",
+      "final_copy": "On-set colorists waste precious shoot minutes swapping LUT tables across mismatched camera feeds. Built around HDMI 2.1a, the panel supports 48 Gbps Fixed Rate Link video alongside Source-Based Tone Mapping for automatic HDR adaptation. Priced at INR 34,500, Pune-engineered Konkan Display KD-H21A ships as a 17-inch 4K120 field reference unit requiring zero manual tone-curve toggling. Production crews keep accurate highlight roll-off straight from cinema bodies. View full KD-H21A connector specs on VoltPulse Media.\n\nDisclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "unverifiable_claims_summary": [
+        {
+          "claim_id": "P16_C2",
+          "claim_text": "Pune startup Konkan Display priced the KD-H21A 17-inch 4K120 field monitor at INR 34,500.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        }
+      ],
+      "originality_score_pct": 5.0,
+      "approval_status": "PENDING_MANAGER_HITL"
+    }
+  },
+  {
+    "piece_id": "PIECE_17",
+    "channel": "Product_Blurb",
+    "publish_date": "2027-01-26",
+    "headline": "Palakkad Rigs Introduces PR-P5X PCIe 5.0 AI Workstation Carrier at INR 29,900",
+    "stage2_draft": {
+      "piece_id": "PIECE_17",
+      "client_id": "CLIENT_01",
+      "channel": "Product_Blurb",
+      "draft_text": "Fragile riser cables and strained GPU power plugs trigger random crashes inside compact AI workstations. Built to PCI-SIG PCIe 5.0 32 GT/s lane speeds, the board routes 128 GB/s two-way x16 traffic alongside a CEM 12V-2x6 supply header. Retailing at INR 29,900, Palakkad Rigs' PR-P5X enclosure carried full 600W accelerator loads while maintaining 45C thermocouple headroom. Local LLM builders gain workstation reliability inside a desk-side chassis. Browse PR-P5X mechanical drawings on VoltPulse Media.",
+      "word_count": 73,
+      "atomic_claims": [
+        {
+          "claim_id": "P17_C1",
+          "claim_text": "PCI-SIG PCIe 5.0 runs at 32 GT/s per lane (128 GB/s bidirectional x16) alongside CEM 12V-2x6 power connector geometry.",
+          "claimed_source_type": "public_tech_standard"
+        },
+        {
+          "claim_id": "P17_C2",
+          "claim_text": "Palakkad Rigs launched the PR-P5X chassis and riser kit at INR 29,900, sustaining 600W GPU power with 45-degree thermocouple margins.",
+          "claimed_source_type": "client_brief"
+        }
+      ]
+    },
+    "stage3_verification": {
+      "piece_id": "PIECE_17",
+      "claim_audit": [
+        {
+          "claim_id": "P17_C1",
+          "claim_text": "PCI-SIG PCIe 5.0 runs at 32 GT/s per lane (128 GB/s bidirectional x16) alongside CEM 12V-2x6 power connector geometry.",
+          "claim_tier": "Tier_1_Public",
+          "verdict": "Correct",
+          "public_source_url": "https://pcisig.com/specifications/pciexpress/",
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Confirmed against PCI-SIG PCIe 5.0 Base and CEM specification summaries."
+        },
+        {
+          "claim_id": "P17_C2",
+          "claim_text": "Palakkad Rigs launched the PR-P5X chassis and riser kit at INR 29,900, sustaining 600W GPU power with 45-degree thermocouple margins.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Fictional vendor, model, pricing, and thermal margin grounded in PIECE_17 summary."
+        }
+      ],
+      "originality_check": {
+        "max_4gram_overlap_pct": 7.5,
+        "trademark_or_slogan_flags": [],
+        "originality_pass": true
+      },
+      "license_flags": [],
+      "gate_status": "PASS"
+    },
+    "stage4_final": {
+      "piece_id": "PIECE_17",
+      "client_id": "CLIENT_01",
+      "channel": "Product_Blurb",
+      "final_copy": "Fragile riser cables and strained GPU power plugs trigger random crashes inside compact AI workstations. Built to PCI-SIG PCIe 5.0 32 GT/s lane speeds, the board routes 128 GB/s two-way x16 traffic alongside a CEM 12V-2x6 supply header. Retailing at INR 29,900, Palakkad Rigs' PR-P5X enclosure carried full 600W accelerator loads while maintaining 45C thermocouple headroom. Local LLM builders gain workstation reliability inside a desk-side chassis. Browse PR-P5X mechanical drawings on VoltPulse Media.\n\nDisclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "unverifiable_claims_summary": [
+        {
+          "claim_id": "P17_C2",
+          "claim_text": "Palakkad Rigs launched the PR-P5X chassis and riser kit at INR 29,900, sustaining 600W GPU power with 45-degree thermocouple margins.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        }
+      ],
+      "originality_score_pct": 7.5,
+      "approval_status": "PENDING_MANAGER_HITL"
+    }
+  },
+  {
+    "piece_id": "PIECE_18",
+    "channel": "Product_Blurb",
+    "publish_date": "2027-01-27",
+    "headline": "Nilgiri Controls Launches NC-MT15 Matter-over-Thread Relay with NFC Tap Onboarding",
+    "stage2_draft": {
+      "piece_id": "PIECE_18",
+      "client_id": "CLIENT_01",
+      "channel": "Product_Blurb",
+      "draft_text": "Scanning tiny QR codes inside dark ceiling junction boxes slows down every electrical retrofit team. Combining Matter over Thread IPv6 mesh networking with NFC tap commissioning, installers provision concealed nodes in seconds before sealing drywall. Ooty maker Nilgiri Controls priced its 16A NC-MT15 relay at INR 2,199 after pairing 24 ceiling switches across concrete rooms without line-of-sight optical scanning. Retrofit contractors eliminate ladder-top pairing delays on multi-floor sites. Inspect NC-MT15 wiring diagrams on VoltPulse Media.",
+      "word_count": 75,
+      "atomic_claims": [
+        {
+          "claim_id": "P18_C1",
+          "claim_text": "Matter over Thread uses IPv6 low-power mesh networking and supports NFC tap-to-commission onboarding.",
+          "claimed_source_type": "public_tech_standard"
+        },
+        {
+          "claim_id": "P18_C2",
+          "claim_text": "Ooty-based Nilgiri Controls priced its 16A NC-MT15 smart relay at INR 2,199 and paired 24 concealed ceiling relays inside concrete rooms.",
+          "claimed_source_type": "client_brief"
+        }
+      ]
+    },
+    "stage3_verification": {
+      "piece_id": "PIECE_18",
+      "claim_audit": [
+        {
+          "claim_id": "P18_C1",
+          "claim_text": "Matter over Thread uses IPv6 low-power mesh networking and supports NFC tap-to-commission onboarding.",
+          "claim_tier": "Tier_1_Public",
+          "verdict": "Correct",
+          "public_source_url": "https://csa-iot.org/all-solutions/matter/",
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Confirmed against CSA Matter over Thread and NFC commissioning specification support."
+        },
+        {
+          "claim_id": "P18_C2",
+          "claim_text": "Ooty-based Nilgiri Controls priced its 16A NC-MT15 smart relay at INR 2,199 and paired 24 concealed ceiling relays inside concrete rooms.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Fictional Ooty maker, SKU, pricing, and retrofit count grounded in PIECE_18 summary."
+        }
+      ],
+      "originality_check": {
+        "max_4gram_overlap_pct": 2.53,
+        "trademark_or_slogan_flags": [],
+        "originality_pass": true
+      },
+      "license_flags": [],
+      "gate_status": "PASS"
+    },
+    "stage4_final": {
+      "piece_id": "PIECE_18",
+      "client_id": "CLIENT_01",
+      "channel": "Product_Blurb",
+      "final_copy": "Scanning tiny QR codes inside dark ceiling junction boxes slows down every electrical retrofit team. Combining Matter over Thread IPv6 mesh networking with NFC tap commissioning, installers provision concealed nodes in seconds before sealing drywall. Ooty maker Nilgiri Controls priced its 16A NC-MT15 relay at INR 2,199 after pairing 24 ceiling switches across concrete rooms without line-of-sight optical scanning. Retrofit contractors eliminate ladder-top pairing delays on multi-floor sites. Inspect NC-MT15 wiring diagrams on VoltPulse Media.\n\nDisclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "unverifiable_claims_summary": [
+        {
+          "claim_id": "P18_C2",
+          "claim_text": "Ooty-based Nilgiri Controls priced its 16A NC-MT15 smart relay at INR 2,199 and paired 24 concealed ceiling relays inside concrete rooms.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        }
+      ],
+      "originality_score_pct": 2.53,
+      "approval_status": "PENDING_MANAGER_HITL"
+    }
+  },
+  {
+    "piece_id": "PIECE_19",
+    "channel": "Product_Blurb",
+    "publish_date": "2027-01-28",
+    "headline": "Chola Acoustics Ships CA-L60 Studio Wireless Transmitter on Bluetooth 6.0",
+    "stage2_draft": {
+      "piece_id": "PIECE_19",
+      "client_id": "CLIENT_01",
+      "channel": "Product_Blurb",
+      "draft_text": "Conventional wireless earbuds introduce jarring vocal echoes that throw live musicians off beat. Bluetooth 6.0 Isochronous Adaptation Layer updates pair cleanly with the LE Audio LC3 codec to tighten wireless frame delivery. Priced at INR 11,400, Chennai lab Chola Acoustics shipped its CA-L60 pocket transmitter delivering 11 ms end-to-end latency in Bengaluru soundstage runs. Touring engineers gain dependable monitoring links without bulky UHF belt packs. Check CA-L60 frequency sweeps on VoltPulse Media.",
+      "word_count": 72,
+      "atomic_claims": [
+        {
+          "claim_id": "P19_C1",
+          "claim_text": "Bluetooth 6.0 includes Isochronous Adaptation Layer (ISOAL) improvements paired with the LE Audio LC3 codec.",
+          "claimed_source_type": "public_tech_standard"
+        },
+        {
+          "claim_id": "P19_C2",
+          "claim_text": "Chennai audio lab Chola Acoustics priced the CA-L60 transmitter at INR 11,400 and measured 11 ms latency in Bengaluru soundstage tests.",
+          "claimed_source_type": "client_brief"
+        }
+      ]
+    },
+    "stage3_verification": {
+      "piece_id": "PIECE_19",
+      "claim_audit": [
+        {
+          "claim_id": "P19_C1",
+          "claim_text": "Bluetooth 6.0 includes Isochronous Adaptation Layer (ISOAL) improvements paired with the LE Audio LC3 codec.",
+          "claim_tier": "Tier_1_Public",
+          "verdict": "Correct",
+          "public_source_url": "https://www.bluetooth.com/specifications/specs/core-specification-6-0/",
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Confirmed against Bluetooth Core Specification 6.0 ISOAL feature notes."
+        },
+        {
+          "claim_id": "P19_C2",
+          "claim_text": "Chennai audio lab Chola Acoustics priced the CA-L60 transmitter at INR 11,400 and measured 11 ms latency in Bengaluru soundstage tests.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Fictional Chennai audio startup, pricing, and 11 ms latency figure grounded in PIECE_19 summary."
+        }
+      ],
+      "originality_check": {
+        "max_4gram_overlap_pct": 12.0,
+        "trademark_or_slogan_flags": [],
+        "originality_pass": true
+      },
+      "license_flags": [],
+      "gate_status": "PASS"
+    },
+    "stage4_final": {
+      "piece_id": "PIECE_19",
+      "client_id": "CLIENT_01",
+      "channel": "Product_Blurb",
+      "final_copy": "Conventional wireless earbuds introduce jarring vocal echoes that throw live musicians off beat. Bluetooth 6.0 Isochronous Adaptation Layer updates pair cleanly with the LE Audio LC3 codec to tighten wireless frame delivery. Priced at INR 11,400, Chennai lab Chola Acoustics shipped its CA-L60 pocket transmitter delivering 11 ms end-to-end latency in Bengaluru soundstage runs. Touring engineers gain dependable monitoring links without bulky UHF belt packs. Check CA-L60 frequency sweeps on VoltPulse Media.\n\nDisclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "unverifiable_claims_summary": [
+        {
+          "claim_id": "P19_C2",
+          "claim_text": "Chennai audio lab Chola Acoustics priced the CA-L60 transmitter at INR 11,400 and measured 11 ms latency in Bengaluru soundstage tests.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        }
+      ],
+      "originality_score_pct": 12.0,
+      "approval_status": "PENDING_MANAGER_HITL"
+    }
+  },
+  {
+    "piece_id": "PIECE_20",
+    "channel": "Product_Blurb",
+    "publish_date": "2027-01-29",
+    "headline": "Satpura Interfaces Debuts SI-U4V2 80 Gbps USB4 v2.0 Dual-NVMe Enclosure",
+    "stage2_draft": {
+      "piece_id": "PIECE_20",
+      "client_id": "CLIENT_01",
+      "channel": "Product_Blurb",
+      "draft_text": "Field video editors still split scratch raids across multiple Type-C ports when USB 40 Gbps saturates. Using USB-IF USB4 Version 2.0 80 Gbps symmetric PAM3 signaling with PCIe tunneling, a single host cable handles dual solid-state blades smoothly. Indore maker Satpura Interfaces priced its aluminum SI-U4V2 enclosure at INR 16,800, sustaining 6.1 GB/s sequential transfers on location. Documentary crews edit uncompressed RAW timelines directly off portable bus-powered storage. Inspect SI-U4V2 thermal logs on VoltPulse Media.",
+      "word_count": 75,
+      "atomic_claims": [
+        {
+          "claim_id": "P20_C1",
+          "claim_text": "USB-IF USB4 Version 2.0 provides 80 Gbps symmetric bandwidth via PAM3 signaling and PCIe tunneling.",
+          "claimed_source_type": "public_tech_standard"
+        },
+        {
+          "claim_id": "P20_C2",
+          "claim_text": "Indore maker Satpura Interfaces priced the SI-U4V2 dual-bay NVMe enclosure at INR 16,800 and sustained 6.1 GB/s sequential transfers.",
+          "claimed_source_type": "client_brief"
+        }
+      ]
+    },
+    "stage3_verification": {
+      "piece_id": "PIECE_20",
+      "claim_audit": [
+        {
+          "claim_id": "P20_C1",
+          "claim_text": "USB-IF USB4 Version 2.0 provides 80 Gbps symmetric bandwidth via PAM3 signaling and PCIe tunneling.",
+          "claim_tier": "Tier_1_Public",
+          "verdict": "Correct",
+          "public_source_url": "https://www.usb.org/usb4",
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Confirmed against USB-IF USB4 Version 2.0 public specification overview."
+        },
+        {
+          "claim_id": "P20_C2",
+          "claim_text": "Indore maker Satpura Interfaces priced the SI-U4V2 dual-bay NVMe enclosure at INR 16,800 and sustained 6.1 GB/s sequential transfers.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "verdict": "Unverifiable",
+          "public_source_url": null,
+          "brief_match": true,
+          "action": "RETAIN",
+          "rationale": "Fictional Indore manufacturer, SKU, INR pricing, and 6.1 GB/s benchmark grounded in PIECE_20 summary."
+        }
+      ],
+      "originality_check": {
+        "max_4gram_overlap_pct": 13.41,
+        "trademark_or_slogan_flags": [],
+        "originality_pass": true
+      },
+      "license_flags": [],
+      "gate_status": "PASS"
+    },
+    "stage4_final": {
+      "piece_id": "PIECE_20",
+      "client_id": "CLIENT_01",
+      "channel": "Product_Blurb",
+      "final_copy": "Field video editors still split scratch raids across multiple Type-C ports when USB 40 Gbps saturates. Using USB-IF USB4 Version 2.0 80 Gbps symmetric PAM3 signaling with PCIe tunneling, a single host cable handles dual solid-state blades smoothly. Indore maker Satpura Interfaces priced its aluminum SI-U4V2 enclosure at INR 16,800, sustaining 6.1 GB/s sequential transfers on location. Documentary crews edit uncompressed RAW timelines directly off portable bus-powered storage. Inspect SI-U4V2 thermal logs on VoltPulse Media.\n\nDisclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "disclosure_line": "Disclosure: This content was drafted with AI assistance under StoryStack editorial supervision for VoltPulse Media and human-verified prior to publication (ASCI SGC 2026).",
+      "unverifiable_claims_summary": [
+        {
+          "claim_id": "P20_C2",
+          "claim_text": "Indore maker Satpura Interfaces priced the SI-U4V2 dual-bay NVMe enclosure at INR 16,800 and sustained 6.1 GB/s sequential transfers.",
+          "claim_tier": "Tier_2_Brief_Fictional",
+          "status": "Unverifiable (Public) / Verified (Internal Brief)"
+        }
+      ],
+      "originality_score_pct": 13.41,
+      "approval_status": "PENDING_MANAGER_HITL"
+    }
+  }
+]

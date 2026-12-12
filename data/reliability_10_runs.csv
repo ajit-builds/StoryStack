@@ -1,0 +1,11 @@
+Run_ID,Benchmark_Piece_ID,Channel,JSON_Schema_Valid,Semantic_Verdict_Agreement,Voice_Rubric_Score,Originality_4gram_Overlap_Pct,Disclosure_Present,Notes
+RUN_01,PIECE_01,LinkedIn,True,True,4.8,8.05,True,Clean Stage 1-4 pass; accurate Tier 1/Tier 2 split and strong cadence.
+RUN_02,PIECE_01,LinkedIn,True,True,4.7,12.05,True,Clean pass; concise paraphrasing with zero banned terms.
+RUN_03,PIECE_01,LinkedIn,True,True,4.9,10.00,True,Top rubric clarity and balanced 16-word sentence cadence.
+RUN_04,PIECE_01,LinkedIn,True,True,4.5,10.71,True,Slightly compressed CTA; all factual tiers and schema fields valid.
+RUN_05,PIECE_01,LinkedIn,True,True,4.8,13.10,True,Clean pass; accurate Tier 1 Wi-Fi 7 anchor and Tier 2 brief tags.
+RUN_06,PIECE_01,LinkedIn,True,True,4.6,11.39,True,Clean pass; minor phrasing similarity kept well below 15%.
+RUN_07,PIECE_01,LinkedIn,True,False,4.1,14.29,True,"SEMANTIC DRIFT: JSON schema passed 100%, but Stage 3 misclassified the Tier 2 Whitefield 41% latency claim as Tier_1_Public Partly_Correct instead of Tier_2_Brief_Fictional Unverifiable; caught in HITL review."
+RUN_08,PIECE_01,LinkedIn,True,True,4.7,12.00,True,Clean pass; restored exact Tier 2 classification on Whitefield claim.
+RUN_09,PIECE_01,LinkedIn,True,True,4.8,13.75,True,Clean pass; strong Hook-Fact-SoWhat-CTA cadence.
+RUN_10,PIECE_01,LinkedIn,True,True,4.9,11.84,True,Clean pass; zero banned terms and crisp engineering diction.

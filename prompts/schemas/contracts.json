@@ -1,0 +1,357 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://storystack.in/schemas/variant-c-contracts.json",
+  "title": "StoryStack Variant C Pipeline Stage Contracts",
+  "description": "Strict JSON Schema (Draft 2020-12) interface contracts for Stages 1-4 of StoryStack's verified brand content pipeline.",
+  "$defs": {
+    "Stage1Output": {
+      "type": "object",
+      "title": "Stage1Output (voice_profile.json)",
+      "additionalProperties": false,
+      "required": [
+        "client_id",
+        "brand_name",
+        "tone_descriptors",
+        "sentence_length_range",
+        "reading_level",
+        "emoji_policy",
+        "banned_terms",
+        "structural_cadence",
+        "mandatory_disclosure_line"
+      ],
+      "properties": {
+        "client_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "brand_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tone_descriptors": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "sentence_length_range": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["min", "max"],
+          "properties": {
+            "min": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "max": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        "reading_level": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["metric", "min", "max"],
+          "properties": {
+            "metric": {
+              "type": "string",
+              "minLength": 1
+            },
+            "min": {
+              "type": "number",
+              "minimum": 1
+            },
+            "max": {
+              "type": "number",
+              "minimum": 1
+            }
+          }
+        },
+        "emoji_policy": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["linkedin", "x_twitter", "newsletter", "product_blurb"],
+          "properties": {
+            "linkedin": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "x_twitter": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "newsletter": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "product_blurb": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "banned_terms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "structural_cadence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "mandatory_disclosure_line": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "Stage2Output": {
+      "type": "object",
+      "title": "Stage2Output (draft_payload.json)",
+      "additionalProperties": false,
+      "required": [
+        "piece_id",
+        "client_id",
+        "channel",
+        "draft_text",
+        "word_count",
+        "atomic_claims"
+      ],
+      "properties": {
+        "piece_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "client_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "channel": {
+          "type": "string",
+          "enum": ["LinkedIn", "X", "Newsletter", "Product_Blurb"]
+        },
+        "draft_text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "word_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "atomic_claims": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["claim_id", "claim_text", "claimed_source_type"],
+            "properties": {
+              "claim_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "claim_text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "claimed_source_type": {
+                "type": "string",
+                "enum": ["public_tech_standard", "client_brief"]
+              }
+            }
+          }
+        }
+      }
+    },
+    "Stage3Output": {
+      "type": "object",
+      "title": "Stage3Output (verification_report.json)",
+      "additionalProperties": false,
+      "required": [
+        "piece_id",
+        "claim_audit",
+        "originality_check",
+        "license_flags",
+        "gate_status"
+      ],
+      "properties": {
+        "piece_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "claim_audit": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "claim_id",
+              "claim_text",
+              "claim_tier",
+              "verdict",
+              "public_source_url",
+              "brief_match",
+              "action",
+              "rationale"
+            ],
+            "properties": {
+              "claim_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "claim_text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "claim_tier": {
+                "type": "string",
+                "enum": [
+                  "Tier_1_Public",
+                  "Tier_2_Brief_Fictional",
+                  "Tier_3_Ungrounded"
+                ]
+              },
+              "verdict": {
+                "type": "string",
+                "enum": ["Correct", "Partly_Correct", "Wrong", "Unverifiable"]
+              },
+              "public_source_url": {
+                "type": ["string", "null"]
+              },
+              "brief_match": {
+                "type": "boolean"
+              },
+              "action": {
+                "type": "string",
+                "enum": ["RETAIN", "REVISE", "HARD_BLOCK"]
+              },
+              "rationale": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "originality_check": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "max_4gram_overlap_pct",
+            "trademark_or_slogan_flags",
+            "originality_pass"
+          ],
+          "properties": {
+            "max_4gram_overlap_pct": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "trademark_or_slogan_flags": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "originality_pass": {
+              "type": "boolean"
+            }
+          }
+        },
+        "license_flags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "gate_status": {
+          "type": "string",
+          "enum": ["PASS", "RETRY_STAGE_2", "ESCALATE_HUMAN"]
+        }
+      }
+    },
+    "Stage4Output": {
+      "type": "object",
+      "title": "Stage4Output (final_package.json)",
+      "additionalProperties": false,
+      "required": [
+        "piece_id",
+        "client_id",
+        "channel",
+        "final_copy",
+        "disclosure_line",
+        "unverifiable_claims_summary",
+        "originality_score_pct",
+        "approval_status"
+      ],
+      "properties": {
+        "piece_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "client_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "channel": {
+          "type": "string",
+          "enum": ["LinkedIn", "X", "Newsletter", "Product_Blurb"]
+        },
+        "final_copy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "disclosure_line": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unverifiable_claims_summary": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["claim_id", "claim_text", "claim_tier", "status"],
+            "properties": {
+              "claim_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "claim_text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "claim_tier": {
+                "type": "string",
+                "enum": ["Tier_2_Brief_Fictional", "Tier_3_Ungrounded"]
+              },
+              "status": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "originality_score_pct": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "approval_status": {
+          "type": "string",
+          "const": "PENDING_MANAGER_HITL"
+        }
+      }
+    }
+  }
+}

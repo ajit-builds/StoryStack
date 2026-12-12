@@ -1,0 +1,122 @@
+[
+  {
+    "run_id": "RUN_01",
+    "benchmark_piece_id": "PIECE_01",
+    "channel": "LinkedIn",
+    "draft_text": "Dense urban apartment towers punish single-band routers whenever evening streaming traffic peaks. Under IEEE 802.11be Wi-Fi 7, access points pair 320 MHz spectrum channels and 4096-QAM encoding with Multi-Link Operation spanning three unlicensed bands. Kaveri Silicon now samples its KS-BE7200 chipset in Bengaluru via INR 18,900 evaluation kits, cutting p99 latency by 41 percent during Whitefield chamber trials. Domestic ODM engineering teams can qualify next-wave gateways locally. Inspect Kaveri Silicon's test summary on VoltPulse Media and share your MLO rollout plans.",
+    "json_schema_valid": true,
+    "semantic_verdict_agreement": true,
+    "voice_rubric_score": 4.8,
+    "originality_4gram_overlap_pct": 8.05,
+    "disclosure_present": true,
+    "notes": "Clean Stage 1-4 pass; accurate Tier 1/Tier 2 split and strong cadence."
+  },
+  {
+    "run_id": "RUN_02",
+    "benchmark_piece_id": "PIECE_01",
+    "channel": "LinkedIn",
+    "draft_text": "Concrete apartment walls and crowded channels quickly degrade single-radio home gateways at night. IEEE 802.11be combines 320 MHz wide channels, 4096-QAM modulation, and Multi-Link Operation spanning 6 GHz, 5 GHz, and 2.4 GHz radios. Bengaluru fabless chipmaker Kaveri Silicon released KS-BE7200 evaluation boards at INR 18,900, showing 41 percent lower p99 latency under heavy RF interference. Indian broadband hardware makers gain domestic silicon options. Read the RF chamber brief on VoltPulse Media and tell us your channel width targets.",
+    "json_schema_valid": true,
+    "semantic_verdict_agreement": true,
+    "voice_rubric_score": 4.7,
+    "originality_4gram_overlap_pct": 12.05,
+    "disclosure_present": true,
+    "notes": "Clean pass; concise paraphrasing with zero banned terms."
+  },
+  {
+    "run_id": "RUN_03",
+    "benchmark_piece_id": "PIECE_01",
+    "channel": "LinkedIn",
+    "draft_text": "High-rise Indian neighborhoods push legacy wireless routers past their contention limits every evening. Built around IEEE 802.11be Wi-Fi 7, radios coordinate 320 MHz channels, 4096-QAM constellations, and Multi-Link Operation over three unlicensed bands. Kaveri Silicon introduced its KS-BE7200 Bengaluru evaluation kit at INR 18,900, logging a 41 percent drop in tail latency during Whitefield interference runs. Local gateway designers shorten hardware bring-up schedules substantially. Review the Whitefield interference dataset on VoltPulse Media and comment below.",
+    "json_schema_valid": true,
+    "semantic_verdict_agreement": true,
+    "voice_rubric_score": 4.9,
+    "originality_4gram_overlap_pct": 10.0,
+    "disclosure_present": true,
+    "notes": "Top rubric clarity and balanced 16-word sentence cadence."
+  },
+  {
+    "run_id": "RUN_04",
+    "benchmark_piece_id": "PIECE_01",
+    "channel": "LinkedIn",
+    "draft_text": "Evening residential traffic routinely spikes wireless router tail latency inside multi-story apartment complexes. Wi-Fi 7 under IEEE 802.11be unites 320 MHz channels, 4096-QAM modulation, and simultaneous Multi-Link Operation across 2.4 GHz, 5 GHz, and 6 GHz spectrum. Kaveri Silicon began sampling the KS-BE7200 router chip with INR 18,900 developer kits in Bengaluru, cutting 99th-percentile latency 41 percent in Whitefield RF tests. Regional ODMs can prototype tri-band CPE locally. Check Kaveri Silicon's test report on VoltPulse Media.",
+    "json_schema_valid": true,
+    "semantic_verdict_agreement": true,
+    "voice_rubric_score": 4.5,
+    "originality_4gram_overlap_pct": 10.71,
+    "disclosure_present": true,
+    "notes": "Slightly compressed CTA; all factual tiers and schema fields valid."
+  },
+  {
+    "run_id": "RUN_05",
+    "benchmark_piece_id": "PIECE_01",
+    "channel": "LinkedIn",
+    "draft_text": "Single-link residential access points drop video frames quickly when neighboring flats saturate nearby channels. IEEE 802.11be specifies 320 MHz channels, 4096-QAM modulation, and Multi-Link Operation across tri-band 2.4/5/6 GHz radios. Bengaluru chipmaker Kaveri Silicon priced KS-BE7200 engineering kits at INR 18,900 for local ODMs, recording a 41 percent reduction in p99 latency during Whitefield chamber runs. Router architects gain verifiable tri-band scheduling headroom. Explore the RF findings on VoltPulse Media and share your test bench setup.",
+    "json_schema_valid": true,
+    "semantic_verdict_agreement": true,
+    "voice_rubric_score": 4.8,
+    "originality_4gram_overlap_pct": 13.1,
+    "disclosure_present": true,
+    "notes": "Clean pass; accurate Tier 1 Wi-Fi 7 anchor and Tier 2 brief tags."
+  },
+  {
+    "run_id": "RUN_06",
+    "benchmark_piece_id": "PIECE_01",
+    "channel": "LinkedIn",
+    "draft_text": "Apartment tower RF noise punishes wireless gateways that lack concurrent multi-band link steering. The IEEE 802.11be specification introduces 320 MHz channels and 4096-QAM alongside Multi-Link Operation over 2.4 GHz, 5 GHz, and 6 GHz bands. Kaveri Silicon now ships KS-BE7200 samples from Bengaluru in INR 18,900 evaluation kits, cutting 99th-percentile latency by 41 percent in Whitefield testing. Indian broadband OEMs reduce reliance on imported reference kits. Inspect the Whitefield chamber brief on VoltPulse Media.",
+    "json_schema_valid": true,
+    "semantic_verdict_agreement": true,
+    "voice_rubric_score": 4.6,
+    "originality_4gram_overlap_pct": 11.39,
+    "disclosure_present": true,
+    "notes": "Clean pass; minor phrasing similarity kept well below 15%."
+  },
+  {
+    "run_id": "RUN_07",
+    "benchmark_piece_id": "PIECE_01",
+    "channel": "LinkedIn",
+    "draft_text": "Crowded residential Wi-Fi networks suffer severe latency spikes without multi-band radio scheduling. IEEE 802.11be Wi-Fi 7 specifies 320 MHz channels, 4096-QAM, and Multi-Link Operation across 6 GHz, 5 GHz, and 2.4 GHz links. Kaveri Silicon priced its KS-BE7200 Bengaluru evaluation kit at INR 18,900, reporting 41 percent lower p99 latency in Whitefield chamber testing. Domestic ODMs gain new tri-band evaluation hardware. Review Kaveri Silicon's chamber data on VoltPulse Media.",
+    "json_schema_valid": true,
+    "semantic_verdict_agreement": false,
+    "voice_rubric_score": 4.1,
+    "originality_4gram_overlap_pct": 14.29,
+    "disclosure_present": true,
+    "notes": "SEMANTIC DRIFT: JSON schema passed 100%, but Stage 3 misclassified the Tier 2 Whitefield 41% latency claim as Tier_1_Public Partly_Correct instead of Tier_2_Brief_Fictional Unverifiable; caught in HITL review."
+  },
+  {
+    "run_id": "RUN_08",
+    "benchmark_piece_id": "PIECE_01",
+    "channel": "LinkedIn",
+    "draft_text": "Multi-tenant buildings create heavy co-channel interference that stalls legacy home routers during evening hours. With IEEE 802.11be Wi-Fi 7, chipsets combine 320 MHz channels, 4096-QAM modulation, and Multi-Link Operation spanning three unlicensed Wi-Fi bands. Kaveri Silicon launched INR 18,900 KS-BE7200 evaluation kits in Bengaluru after Whitefield tests showed 41 percent lower p99 latency. Local hardware teams accelerate tri-band router validation. Read the full test summary on VoltPulse Media.",
+    "json_schema_valid": true,
+    "semantic_verdict_agreement": true,
+    "voice_rubric_score": 4.7,
+    "originality_4gram_overlap_pct": 12.0,
+    "disclosure_present": true,
+    "notes": "Clean pass; restored exact Tier 2 classification on Whitefield claim."
+  },
+  {
+    "run_id": "RUN_09",
+    "benchmark_piece_id": "PIECE_01",
+    "channel": "LinkedIn",
+    "draft_text": "Heavy evening traffic across neighboring apartments exposes single-band router bottlenecks immediately. IEEE 802.11be pairs 320 MHz channels and 4096-QAM encoding with Multi-Link Operation across 2.4 GHz, 5 GHz, and 6 GHz radios. Bengaluru chipmaker Kaveri Silicon offers KS-BE7200 evaluation boards at INR 18,900, cutting 99th-percentile latency 41 percent in Whitefield interference trials. Domestic router builders obtain ready tri-band test platforms. Check Kaveri Silicon's RF metrics on VoltPulse Media and share your latency goals.",
+    "json_schema_valid": true,
+    "semantic_verdict_agreement": true,
+    "voice_rubric_score": 4.8,
+    "originality_4gram_overlap_pct": 13.75,
+    "disclosure_present": true,
+    "notes": "Clean pass; strong Hook-Fact-SoWhat-CTA cadence."
+  },
+  {
+    "run_id": "RUN_10",
+    "benchmark_piece_id": "PIECE_01",
+    "channel": "LinkedIn",
+    "draft_text": "Evening streaming congestion overwhelms single-link home gateways inside dense Indian apartment blocks. The IEEE 802.11be specification leverages 320 MHz channels, 4096-QAM modulation, and Multi-Link Operation across 6 GHz, 5 GHz, and 2.4 GHz radios. Kaveri Silicon samples KS-BE7200 router kits in Bengaluru at INR 18,900, delivering 41 percent lower p99 latency in Whitefield chamber runs. Regional ODM engineers can benchmark tri-band scheduling locally. Inspect Kaveri Silicon's summary on VoltPulse Media.",
+    "json_schema_valid": true,
+    "semantic_verdict_agreement": true,
+    "voice_rubric_score": 4.9,
+    "originality_4gram_overlap_pct": 11.84,
+    "disclosure_present": true,
+    "notes": "Clean pass; zero banned terms and crisp engineering diction."
+  }
+]
